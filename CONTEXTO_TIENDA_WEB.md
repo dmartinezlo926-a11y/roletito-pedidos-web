@@ -1,6 +1,6 @@
 # Roletito Bakery · Pedidos en Línea — Contexto y Memoria del Proyecto
 
-- **URL pública en producción (Vercel):** `https://roletito-bakery.vercel.app/` (Proyecto Vercel: `roletito/roletito-bakery`).
+- **URL pública en producción (Vercel):** `https://roletito-bakery.vercel.app/` (Equipo `ROLETITO` `team_LksfXCIFcOi43uNZWGtgPZB2`, Proyecto `roletito-bakery` `prj_1jNunT2jPVXJ1Azo9qZxVEKelUtA`; nota: existe un proyecto duplicado `sitio-roletito` creado por accidente en Vercel Drop que no es el principal).
 - **Directorio del proyecto en Antigravity:** `/Users/diegomacbook/.gemini/antigravity/scratch/roletito-pedidos-web`
 - **Proyecto hermano (ERP / Administración interna):** `/Users/diegomacbook/.gemini/antigravity/scratch/roletito-bakery` (`Torre de Control v6.6` → `https://roletitio-bakery.web.app`). **Mantener ambos repositorios separados.**
 

@@ -1,4 +1,10 @@
 {
   "cleanUrls": false,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/img/:path*",
+      "destination": "https://cdn.jsdelivr.net/gh/dmartinezlo926-a11y/roletito-pedidos-web@main/img/:path*"
+    }
+  ]
 }
