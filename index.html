@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roletito Bakery | Roles de Canela Artesanales en Guadalajara y Zapopan</title>
+  <meta name="description" content="Pide en línea los mejores roles de canela artesanales en Guadalajara y Zapopan. Sabores Clásico, Oreo, Nutella con Chispas de Chocolate y Lotus recién horneados.">
+  <meta name="keywords" content="Roletito Bakery, roles de canela Guadalajara, roles de canela Zapopan, postres a domicilio Guadalajara, rol Lotus, rol Nutella, rol Oreo">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Roletito Bakery">
+  <meta name="google-site-verification" content="AUH4oRhlO2MsqEzd0eMQXBCH1RyucXi0DGhwEYpkf5E" />
+
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="Roletito Bakery">
+  <meta property="og:title" content="Roletito Bakery | Roles de Canela Artesanales en Guadalajara">
+  <meta property="og:description" content="Roles de canela suaves por dentro y preparados al momento: Clásico, Oreo, Nutella con Chispas de Chocolate y Lotus. Pedidos en línea con entrega en GDL y Zapopan.">
+
+  <!-- Datos Estructurados JSON-LD Schema.org Bakery -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Roletito Bakery",
+    "description": "Panadería artesanal especializada en roles de canela recién horneados en Guadalajara y Zapopan, Jalisco.",
+    "telephone": "+52-33-1877-9897",
+    "priceRange": "$50 - $65 MXN",
+    "servesCuisine": "Repostería Artesanal y Roles de Canela",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Guadalajara",
+      "addressRegion": "Jalisco",
+      "addressCountry": "MX"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Guadalajara" },
+      { "@type": "City", "name": "Zapopan" }
+    ]
+  }
+  </script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tipografías Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            cobalt: {
+              DEFAULT: '#004aad',
+              50: '#eff6ff',
+              100: '#dbeafe',
+              600: '#004aad',
+              700: '#003a8c',
+              800: '#002c6b',
+            },
+            charcoal: '#111827',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Textura sutil tipo mármol blanco minimalista */
+    .marble-surface {
+      background-color: #ffffff;
+      background-image: 
+        radial-gradient(at 15% 20%, rgba(241, 245, 249, 0.85) 0px, transparent 55%),
+        radial-gradient(at 85% 15%, rgba(248, 250, 252, 0.9) 0px, transparent 50%),
+        radial-gradient(at 70% 80%, rgba(241, 245, 249, 0.75) 0px, transparent 60%),
+        linear-gradient(125deg, #ffffff 0%, #f8fafc 48%, #ffffff 100%);
+    }
+
+    /* Animaciones suaves para transiciones y microinteracciones */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-float-slow {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+
+    /* Scrollbar limpio para el drawer del carrito */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f8fafc;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="bg-white text-charcoal antialiased selection:bg-cobalt selection:text-white">
+
+  <!-- =====================================================================
+       BARRA DE NAVEGACIÓN SUPERIOR STICKY
+  ====================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
+      <!-- Marca / Logotipo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-2xl bg-cobalt flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+          <!-- Isotipo espiral minimalista Roletito -->
+          <svg class="w-6 h-6 text-white" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+            <path d="M16 16c0-1.5 1.3-2.6 2.8-2.6 2.5 0 4.4 2.1 4.4 4.7 0 3.9-3.2 7-7.2 7-5.3 0-9.6-4.3-9.6-9.6 0-6.8 5.5-12.3 12.3-12.3 4.8 0 9.1 2.7 11.1 6.8" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight text-charcoal block leading-none">
+            Roletito Bakery<span class="text-cobalt">.</span>
+          </span>
+          <span class="text-[11px] font-medium text-slate-500 tracking-wide uppercase">Guadalajara, Jal.</span>
+        </div>
+      </a>
+
+      <!-- Navegación rápida en escritorio -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#catalogo" class="hover:text-cobalt transition-colors">Menú</a>
+        <a href="#como-pedir" class="hover:text-cobalt transition-colors">Cómo pedir</a>
+        <a href="#contacto" class="hover:text-cobalt transition-colors">Contacto</a>
+      </nav>
+
+      <!-- Botón Carrito en Header -->
+      <button onclick="toggleCart(true)" class="relative inline-flex items-center gap-2.5 bg-cobalt hover:bg-cobalt-700 active:scale-[0.98] text-white font-semibold text-sm px-4 sm:px-5 py-2.5 rounded-full shadow-sm transition-all cursor-pointer" aria-label="Abrir carrito de compras">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+        </svg>
+        <span class="hidden sm:inline">Tu Pedido</span>
+        <span id="header-cart-count" class="bg-white text-cobalt text-xs font-extrabold px-2 py-0.5 rounded-full min-w-[22px] text-center">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       HERO SECTION - ESTÉTICA MINIMALISTA DE ESTUDIO
+  ====================================================================== -->
+  <section class="marble-surface border-b border-slate-100 overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-20 lg:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Columna de Texto -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cobalt-50 border border-cobalt-100 text-cobalt text-xs font-semibold tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-cobalt animate-pulse"></span>
+            Horneados frescos todos los días en Guadalajara
+          </div>
+
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[54px] text-charcoal tracking-tight leading-[1.1]">
+            Roles de canela artesanales, <span class="text-cobalt">suaves por dentro</span> y preparados al momento.
+          </h1>
+
+          <p class="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Elaborados con masa artesanal esponjosa, mantequilla pura, canela aromática y coberturas irresistibles. Elige tus roles individuales favoritos y pídelos en línea para recolección o envío a domicilio en Guadalajara y Zapopan.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+            <a href="#catalogo" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-cobalt hover:bg-cobalt-700 text-white font-semibold px-8 py-3.5 rounded-full shadow-md shadow-cobalt/15 transition-all">
+              <span>Ver menú de roles</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+            <button onclick="toggleCart(true)" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-charcoal border border-slate-200 font-semibold px-6 py-3.5 rounded-full transition-all cursor-pointer">
+              <span>Revisar mi carrito</span>
+            </button>
+          </div>
+
+          <!-- Aviso claro de cotización de envío por WhatsApp -->
+          <div class="inline-flex items-center gap-2 text-xs sm:text-sm text-slate-600 bg-white/90 border border-slate-200/90 px-4 py-2.5 rounded-2xl shadow-2xs">
+            <svg class="w-4 h-4 text-cobalt shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span><strong class="text-charcoal">Envíos a domicilio:</strong> El envío se cotiza al momento de mandar el WhatsApp.</span>
+          </div>
+
+          <!-- Indicadores de calidad -->
+          <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-200/70 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <p class="font-display font-bold text-lg sm:text-xl text-charcoal">Artesanal</p>
+              <p class="text-xs text-slate-500">Miga suave y esponjosa</p>
+            </div>
+            <div>
+              <p class="font-display font-bold text-lg sm:text-xl text-charcoal">4 Sabores</p>
+              <p class="text-xs text-slate-500">Preparados al momento</p>
+            </div>
+            <div>
+              <p class="font-display font-bold text-lg sm:text-xl text-charcoal">GDL &amp; ZPN</p>
+              <p class="text-xs text-slate-500">Cotización por WhatsApp</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Ilustración Estudio SVG Hero -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-[380px] aspect-square rounded-3xl bg-white border border-slate-200/80 shadow-xl shadow-slate-200/50 p-6 flex flex-col items-center justify-center">
+            <!-- Etiqueta flotante superior -->
+            <div class="absolute -top-3.5 right-6 bg-charcoal text-white text-xs font-semibold px-3.5 py-1.5 rounded-full shadow-md">
+              Desde $50 MXN
+            </div>
+
+            <!-- SVG Ilustración Detallada de Estudio: Rol de Canela Glaseado -->
+            <svg class="w-64 h-64 sm:w-72 sm:h-72 animate-float-slow" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <!-- Gradiente de masa dorada -->
+                <radialGradient id="doughGrad" cx="45%" cy="40%" r="55%">
+                  <stop offset="0%" stop-color="#F5D09C"/>
+                  <stop offset="65%" stop-color="#DDA15E"/>
+                  <stop offset="100%" stop-color="#BC6C25"/>
+                </radialGradient>
+                <!-- Gradiente glaseado queso crema -->
+                <linearGradient id="icingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FFFFFF"/>
+                  <stop offset="70%" stop-color="#F8FAFC"/>
+                  <stop offset="100%" stop-color="#E2E8F0"/>
+                </linearGradient>
+                <!-- Sombra suave de estudio -->
+                <filter id="studioShadow" x="-15%" y="-15%" width="130%" height="135%">
+                  <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.12"/>
+                </filter>
+              </defs>
+
+              <!-- Plato minimalista de porcelana -->
+              <ellipse cx="160" cy="235" rx="122" ry="34" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="2"/>
+              <ellipse cx="160" cy="231" rx="96" ry="23" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+              <!-- Cuerpo principal del Rol de Canela -->
+              <g filter="url(#studioShadow)">
+                <!-- Base horneada -->
+                <path d="M68 175C68 126 108 92 160 92C212 92 252 126 252 175C252 212 214 232 160 232C106 232 68 212 68 175Z" fill="url(#doughGrad)"/>
+                
+                <!-- Capas espirales de canela y azúcar mascabado -->
+                <path d="M160 104C116 104 82 132 82 168C82 198 114 218 160 218C206 218 238 198 238 168C238 132 204 104 160 104Z" stroke="#6F3811" stroke-width="5.5" stroke-linecap="round" opacity="0.85"/>
+                <path d="M160 118C126 118 100 139 100 166C100 189 124 205 160 205C196 205 220 189 220 166C220 139 194 118 160 118Z" stroke="#582909" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+                <path d="M160 133C137 133 119 147 119 165C119 181 135 192 160 192C185 192 201 181 201 165C201 147 183 133 160 133Z" stroke="#6F3811" stroke-width="4.5" stroke-linecap="round"/>
+                <path d="M160 148C148 148 139 155 139 164C139 172 147 178 160 178C173 178 181 172 181 164C181 155 172 148 160 148Z" stroke="#4A2006" stroke-width="4" stroke-linecap="round"/>
+
+                <!-- Glaseado cremoso de queso crema cayendo orgánicamente -->
+                <path d="M104 118C122 103 142 98 165 99C188 100 212 108 225 125C234 137 238 153 233 164C229 173 222 167 219 158C215 147 207 154 205 168C203 181 193 184 189 170C185 156 175 156 171 174C167 190 154 191 151 174C148 157 137 157 133 171C129 183 118 181 116 167C114 154 105 150 99 161C94 170 85 167 86 153C87 139 93 127 104 118Z" fill="url(#icingGrad)" stroke="#E2E8F0" stroke-width="1.5"/>
+
+                <!-- Brillos sutiles en el glaseado -->
+                <path d="M126 116C140 109 158 107 176 110" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+                <path d="M192 117C200 121 206 126 210 132" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+
+                <!-- Finos granos de canela espolvoreados -->
+                <circle cx="145" cy="126" r="1.4" fill="#7C2D12" opacity="0.65"/>
+                <circle cx="168" cy="122" r="1.6" fill="#7C2D12" opacity="0.65"/>
+                <circle cx="157" cy="136" r="1.3" fill="#7C2D12" opacity="0.65"/>
+                <circle cx="182" cy="134" r="1.5" fill="#7C2D12" opacity="0.55"/>
+                <circle cx="132" cy="138" r="1.3" fill="#7C2D12" opacity="0.55"/>
+              </g>
+            </svg>
+
+            <div class="w-full flex items-center justify-between pt-2 border-t border-slate-100 text-xs text-slate-500">
+              <span class="font-medium text-charcoal">Rol Clásico Signature</span>
+              <span class="text-cobalt font-semibold">Queso Crema Artesanal</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       CATÁLOGO DE ROLES INDIVIDUALES
+  ====================================================================== -->
+  <main id="catalogo" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+    <!-- Encabezado de Sección -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 sm:mb-12">
+      <div>
+        <span class="text-cobalt font-bold text-xs uppercase tracking-widest">Menú Individual</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-charcoal tracking-tight mt-1">
+          Elige tus roles favoritos
+        </h2>
+      </div>
+      <p class="text-slate-500 text-sm sm:text-base max-w-md">
+        Arma tu pedido seleccionando la cantidad de cada sabor que se te antoje. Todos los precios están en pesos mexicanos (MXN).
+      </p>
+    </div>
+
+    <!-- Grid de Productos (2 columnas en tablet, 2 o 4 en escritorio para resaltar los 4 sabores) -->
+    <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6 sm:gap-8">
+      <!-- Las tarjetas se inyectan dinámicamente vía JS -->
+    </div>
+  </main>
+
+  <!-- =====================================================================
+       SECCIÓN CÓMO PEDIR & MODALIDADES DE ENTREGA
+  ====================================================================== -->
+  <section id="como-pedir" class="marble-surface border-t border-slate-200/70 py-14 sm:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-xl mx-auto mb-12">
+        <span class="text-cobalt font-bold text-xs uppercase tracking-widest">Proceso Rápido</span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-charcoal tracking-tight mt-1">
+          ¿Cómo hacer tu pedido?
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+        
+        <!-- Paso 1 -->
+        <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-cobalt-50 text-cobalt font-display font-extrabold text-base flex items-center justify-center mb-4">
+            01
+          </div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Selecciona tus roles</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Agrega al carrito los sabores y cantidades que prefieras: Clásico, Oreo, Nutella con Chispas de Chocolate o Lotus.
+          </p>
+        </div>
+
+        <!-- Paso 2 -->
+        <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-cobalt-50 text-cobalt font-display font-extrabold text-base flex items-center justify-center mb-4">
+            02
+          </div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Elige entrega y datos</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Selecciona recoger en punto de entrega en Guadalajara sin costo o envío a domicilio (Guadalajara / Zapopan). El envío se cotiza al momento de mandar el WhatsApp.
+          </p>
+        </div>
+
+        <!-- Paso 3 -->
+        <div class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+          <div class="w-11 h-11 rounded-xl bg-cobalt-50 text-cobalt font-display font-extrabold text-base flex items-center justify-center mb-4">
+            03
+          </div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Confirma por WhatsApp</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Genera tu folio único al instante y envíanos el resumen directo por WhatsApp para cotizar tu envío y coordinar tus roles recién hechos.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FOOTER & CONTACTO
+  ====================================================================== -->
+  <footer id="contacto" class="bg-white border-t border-slate-200/80 py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-6 text-sm text-slate-500">
+      <div class="flex flex-col sm:flex-row items-center gap-2.5 text-center sm:text-left">
+        <span class="font-display font-extrabold text-lg text-charcoal">Roletito Bakery<span class="text-cobalt">.</span></span>
+        <span class="hidden sm:inline">·</span>
+        <span>Roles artesanales en Guadalajara y Zapopan, Jalisco</span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-5">
+        <a href="https://wa.me/523318779897" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-cobalt hover:text-cobalt-700 font-semibold transition-colors">
+          <span>WhatsApp Directo (33 1877 9897)</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+        <button type="button" onclick="downloadSiteHtml()" class="inline-flex items-center gap-1.5 text-xs text-slate-400 hover:text-slate-700 border border-slate-200 hover:border-slate-300 px-3 py-1.5 rounded-full transition-colors cursor-pointer" title="Descargar archivo index.html para subir a hosting">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+          </svg>
+          <span>Descargar index.html</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       BOTÓN FLOTANTE MÓVIL PARA CARRITO (VISIBLE CUANDO HAY ARTÍCULOS)
+  ====================================================================== -->
+  <div id="floating-cart-bar" class="fixed bottom-4 inset-x-4 sm:hidden z-30 transition-all duration-300 translate-y-24 opacity-0 pointer-events-none">
+    <button onclick="toggleCart(true)" class="w-full bg-cobalt text-white font-semibold py-3.5 px-5 rounded-2xl shadow-xl shadow-cobalt/30 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <span id="floating-cart-count" class="bg-white text-cobalt text-xs font-extrabold px-2.5 py-0.5 rounded-full">0</span>
+        <span>Ver mi pedido</span>
+      </div>
+      <span id="floating-cart-total" class="font-display font-bold text-base">$0 MXN</span>
+    </button>
+  </div>
+
+  <!-- =====================================================================
+       TOAST DE NOTIFICACIÓN (SIN ALERT())
+  ====================================================================== -->
+  <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-charcoal text-white px-4 py-3 rounded-2xl shadow-xl flex items-center gap-3 text-sm font-medium border border-slate-700">
+      <span class="w-6 h-6 rounded-full bg-cobalt flex items-center justify-center text-white shrink-0">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+      </span>
+      <span id="toast-message">Producto agregado al pedido</span>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       DRAWER LATERAL: CARRITO & CHECKOUT INTEGRADO
+  ====================================================================== -->
+  <div id="cart-backdrop" onclick="toggleCart(false)" class="fixed inset-0 bg-slate-900/40 backdrop-blur-xs z-50 hidden transition-opacity opacity-0"></div>
+
+  <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 ease-out flex flex-col">
+    
+    <!-- Header del Drawer -->
+    <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between bg-white shrink-0">
+      <div>
+        <h3 id="drawer-title" class="font-display font-extrabold text-xl text-charcoal">Tu Pedido</h3>
+        <p id="drawer-subtitle" class="text-xs text-slate-500">Revisa tus roles antes de confirmar</p>
+      </div>
+      <button onclick="toggleCart(false)" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition-colors cursor-pointer" aria-label="Cerrar carrito">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- VISTA 1: LISTA DE ARTÍCULOS EN CARRITO -->
+    <div id="cart-items-view" class="flex-1 overflow-y-auto p-6 space-y-4">
+      <!-- Estado vacío -->
+      <div id="empty-cart-state" class="h-full flex flex-col items-center justify-center text-center py-12">
+        <div class="w-16 h-16 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mb-4">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+        </div>
+        <h4 class="font-display font-bold text-lg text-charcoal">Tu pedido está vacío</h4>
+        <p class="text-sm text-slate-500 max-w-xs mt-1 mb-6">
+          Agrega tus roles individuales favoritos del menú para comenzar tu orden.
+        </p>
+        <button onclick="toggleCart(false)" class="bg-cobalt hover:bg-cobalt-700 text-white text-sm font-semibold px-6 py-2.5 rounded-full transition-colors cursor-pointer">
+          Explorar menú
+        </button>
+      </div>
+
+      <!-- Lista dinámica de ítems -->
+      <div id="cart-items-list" class="space-y-3.5"></div>
+    </div>
+
+    <!-- VISTA 2: FORMULARIO DE CHECKOUT -->
+    <form id="checkout-form-view" onsubmit="submitOrder(event)" class="hidden flex-1 overflow-y-auto p-6 space-y-4">
+      <button type="button" onclick="switchDrawerStep('cart')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-cobalt hover:text-cobalt-700 mb-1 cursor-pointer">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+        </svg>
+        Volver a editar roles
+      </button>
+
+      <!-- Mensaje de error de validación en línea -->
+      <div id="checkout-error-box" class="hidden bg-red-50 border border-red-200 text-red-700 text-xs font-medium px-3.5 py-2.5 rounded-xl"></div>
+
+      <!-- Nombre Completo -->
+      <div>
+        <label for="customer-name" class="block text-xs font-semibold text-charcoal mb-1.5">Nombre completo *</label>
+        <input type="text" id="customer-name" required placeholder="Ej. Sofía Hernández" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:bg-white focus:border-cobalt transition-colors">
+      </div>
+
+      <!-- Teléfono / WhatsApp -->
+      <div>
+        <label for="customer-phone" class="block text-xs font-semibold text-charcoal mb-1.5">Teléfono / WhatsApp (opcional)</label>
+        <input type="tel" id="customer-phone" placeholder="Ej. 33 1234 5678" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:bg-white focus:border-cobalt transition-colors">
+      </div>
+
+      <!-- Selector de Entrega (2 opciones: Recoger o Envío cotizado por WhatsApp) -->
+      <div>
+        <label class="block text-xs font-semibold text-charcoal mb-1.5">Modalidad de entrega *</label>
+        <div class="space-y-2">
+          <label class="block cursor-pointer">
+            <input type="radio" name="deliveryType" value="pickup_gdl" checked onchange="handleDeliveryChange()" class="peer sr-only">
+            <div class="p-3 rounded-xl border border-slate-200 bg-slate-50 peer-checked:bg-cobalt-50 peer-checked:border-cobalt peer-checked:text-cobalt transition-all flex items-center justify-between gap-2">
+              <div>
+                <p class="text-xs font-bold">Recoger en punto de entrega (Guadalajara)</p>
+                <p class="text-[11px] opacity-80">Entrega acordada en GDL</p>
+              </div>
+              <span class="text-xs font-extrabold shrink-0">$0 MXN (Gratis)</span>
+            </div>
+          </label>
+
+          <label class="block cursor-pointer">
+            <input type="radio" name="deliveryType" value="delivery_gdl_zpn" onchange="handleDeliveryChange()" class="peer sr-only">
+            <div class="p-3 rounded-xl border border-slate-200 bg-slate-50 peer-checked:bg-cobalt-50 peer-checked:border-cobalt peer-checked:text-cobalt transition-all flex items-center justify-between gap-2">
+              <div>
+                <p class="text-xs font-bold">Envío a domicilio (Guadalajara / Zapopan)</p>
+                <p class="text-[11px] opacity-80">El envío se cotiza al momento de mandar el WhatsApp</p>
+              </div>
+              <span class="text-[11px] font-extrabold text-right shrink-0">Por cotizar</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <!-- Colonia o referencia de entrega (Visible solo cuando es envío a domicilio) -->
+      <div id="address-field-container" class="hidden">
+        <label for="customer-address" class="block text-xs font-semibold text-charcoal mb-1.5">Colonia o referencia de entrega (para cotizar tu envío en WhatsApp)</label>
+        <textarea id="customer-address" rows="2" placeholder="Ej. Col. Providencia / Av. Vallarta, Guadalajara o Zapopan" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:bg-white focus:border-cobalt transition-colors resize-none"></textarea>
+      </div>
+
+      <!-- Notas adicionales -->
+      <div>
+        <label for="customer-notes" class="block text-xs font-semibold text-charcoal mb-1.5">Notas del pedido (opcional)</label>
+        <input type="text" id="customer-notes" placeholder="Ej. Hora aproximada, dedicatoria o indicaciones extra" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:bg-white focus:border-cobalt transition-colors">
+      </div>
+
+      <!-- Método de Pago -->
+      <div>
+        <label for="payment-method" class="block text-xs font-semibold text-charcoal mb-1.5">Método de pago *</label>
+        <select id="payment-method" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:bg-white focus:border-cobalt transition-colors">
+          <option value="Transferencia">Transferencia</option>
+          <option value="Efectivo">Efectivo</option>
+          <option value="Terminal Clip">Terminal Clip</option>
+        </select>
+      </div>
+    </form>
+
+    <!-- Footer del Drawer con Totales y Botón de Acción -->
+    <div id="drawer-footer" class="hidden border-t border-slate-200 p-6 bg-slate-50/80 shrink-0 space-y-3">
+      <div class="space-y-1.5 text-sm">
+        <div class="flex justify-between text-slate-600">
+          <span>Subtotal productos</span>
+          <span id="summary-subtotal" class="font-medium text-charcoal">$0 MXN</span>
+        </div>
+        <div class="flex justify-between items-start gap-2 text-slate-600">
+          <span id="summary-shipping-label">Envío</span>
+          <span id="summary-shipping" class="font-medium text-charcoal text-right text-xs">Se cotiza al momento de mandar el WhatsApp</span>
+        </div>
+        <div class="flex justify-between items-baseline gap-2 text-base font-display font-extrabold text-charcoal pt-2 border-t border-slate-200">
+          <span>Total productos</span>
+          <span id="summary-total" class="text-cobalt text-right">$0 MXN</span>
+        </div>
+      </div>
+
+      <!-- Botón Paso 1: Ir a datos de entrega -->
+      <button id="btn-proceed-checkout" onclick="switchDrawerStep('checkout')" class="w-full bg-cobalt hover:bg-cobalt-700 active:scale-[0.99] text-white font-semibold py-3.5 rounded-full shadow-md shadow-cobalt/20 transition-all cursor-pointer">
+        Continuar con mis datos
+      </button>
+
+      <!-- Botón Paso 2: Confirmar Pedido -->
+      <button id="btn-confirm-order" type="submit" form="checkout-form-view" class="hidden w-full bg-cobalt hover:bg-cobalt-700 active:scale-[0.99] text-white font-semibold py-3.5 rounded-full shadow-md shadow-cobalt/20 transition-all cursor-pointer">
+        Confirmar y enviar pedido
+      </button>
+    </div>
+
+  </aside>
+
+  <!-- =====================================================================
+       MODAL DE CONFIRMACIÓN DE PEDIDO (CON FOLIO ÚNICO, COPIAR Y WHATSAPP)
+  ====================================================================== -->
+  <div id="confirmation-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/50 backdrop-blur-xs">
+    <div class="bg-white w-full max-w-lg rounded-3xl shadow-2xl border border-slate-200 overflow-hidden">
+      
+      <!-- Encabezado Azul Cobalto -->
+      <div class="bg-cobalt text-white px-6 py-6 text-center relative">
+        <div class="w-12 h-12 rounded-2xl bg-white/15 mx-auto flex items-center justify-center mb-3">
+          <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+          </svg>
+        </div>
+        <span id="modal-folio-badge" class="inline-block bg-white text-cobalt font-display font-extrabold text-xs px-3.5 py-1 rounded-full tracking-wider uppercase mb-2">
+          #ROL-0000
+        </span>
+        <h3 class="font-display font-extrabold text-2xl">¡Pedido listo para hornear!</h3>
+        <p class="text-cobalt-100 text-xs sm:text-sm mt-1">
+          Envía tu resumen por WhatsApp o cópialo con un clic para confirmar tu orden.
+        </p>
+      </div>
+
+      <!-- Cuerpo del Resumen -->
+      <div class="p-6 space-y-4 max-h-[60vh] overflow-y-auto">
+        <div class="bg-slate-50 border border-slate-200/90 rounded-2xl p-4">
+          <pre id="modal-order-summary" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-charcoal leading-relaxed"></pre>
+        </div>
+
+        <!-- Botones de Acción -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+          <button onclick="copyOrderSummary()" id="btn-copy-summary" class="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-charcoal font-semibold text-sm py-3 px-4 rounded-xl transition-colors cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            <span id="copy-btn-text">Copiar resumen</span>
+          </button>
+
+          <a id="btn-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold text-sm py-3 px-4 rounded-xl shadow-sm transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            </svg>
+            <span>Enviar pedido por WhatsApp</span>
+          </a>
+        </div>
+
+        <button onclick="resetAfterOrder()" class="w-full text-center text-xs font-semibold text-slate-500 hover:text-charcoal py-2 cursor-pointer">
+          Cerrar y hacer un nuevo pedido
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       LÓGICA DE APLICACIÓN, CATÁLOGO SVG Y FLUJO DE PEDIDOS
+  ====================================================================== -->
+  <script>
+    // ---------------------------------------------------------------------
+    // 1. ILUSTRACIONES VECTORIALES DE ESTUDIO (SVG) PARA LOS 4 ROLES
+    // ---------------------------------------------------------------------
+    const PRODUCT_SVGS = {
+      // 1. Rol Clásico ($50 MXN): Espiral dorada + glaseado cremoso de queso crema
+      clasico: `
+        <svg class="w-44 h-44 mx-auto" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="166" rx="84" ry="22" fill="#F1F5F9"/>
+          <!-- Cuerpo del rol -->
+          <path d="M46 122C46 87 74 63 110 63C146 63 174 87 174 122C174 148 148 162 110 162C72 162 46 148 46 122Z" fill="#DDA15E"/>
+          <!-- Espirales de canela -->
+          <path d="M110 72C80 72 56 91 56 117C56 138 78 152 110 152C142 152 164 138 164 117C164 91 140 72 110 72Z" stroke="#6F3811" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M110 84C87 84 69 98 69 116C69 132 86 142 110 142C134 142 151 132 151 116C151 98 133 84 110 84Z" stroke="#582909" stroke-width="4" stroke-linecap="round"/>
+          <path d="M110 96C95 96 84 105 84 115C84 124 94 131 110 131C126 131 136 124 136 115C136 105 125 96 110 96Z" stroke="#6F3811" stroke-width="3.5" stroke-linecap="round"/>
+          <!-- Glaseado cremoso de queso crema -->
+          <path d="M71 82C84 71 98 67 114 68C130 69 147 75 156 87C162 95 165 106 161 114C158 120 153 116 151 110C148 102 143 107 141 117C140 126 133 128 130 118C127 108 120 108 117 121C114 132 105 133 103 121C101 109 93 109 90 119C87 127 80 126 78 116C77 107 71 104 67 112C63 118 57 116 58 106C59 96 63 88 71 82Z" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+          <path d="M88 80C98 75 111 74 123 76" stroke="#F8FAFC" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="102" cy="87" r="1.2" fill="#7C2D12" opacity="0.55"/>
+          <circle cx="118" cy="84" r="1.3" fill="#7C2D12" opacity="0.55"/>
+        </svg>
+      `,
+
+      // 2. Rol Oreo ($60 MXN): Glaseado de queso crema + mini galleta Oreo + galleta Oreo triturada
+      oreo: `
+        <svg class="w-44 h-44 mx-auto" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="166" rx="84" ry="22" fill="#F1F5F9"/>
+          <!-- Cuerpo del rol -->
+          <path d="M46 122C46 87 74 63 110 63C146 63 174 87 174 122C174 148 148 162 110 162C72 162 46 148 46 122Z" fill="#D49552"/>
+          <path d="M110 72C80 72 56 91 56 117C56 138 78 152 110 152C142 152 164 138 164 117C164 91 140 72 110 72Z" stroke="#582909" stroke-width="4.5" stroke-linecap="round"/>
+          <!-- Glaseado queso crema -->
+          <path d="M71 82C84 71 98 67 114 68C130 69 147 75 156 87C162 95 165 106 161 114C158 120 153 116 151 110C148 102 143 107 141 117C140 126 133 128 130 118C127 108 120 108 117 121C114 132 105 133 103 121C101 109 93 109 90 119C87 127 80 126 78 116C77 107 71 104 67 112C63 118 57 116 58 106C59 96 63 88 71 82Z" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+          <!-- Mini galleta Oreo coronando el rol -->
+          <g transform="translate(113, 52) rotate(14)">
+            <ellipse cx="21" cy="18" rx="20" ry="14" fill="#1E293B"/>
+            <ellipse cx="21" cy="15" rx="20" ry="14" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+            <ellipse cx="21" cy="15" rx="13" ry="9" stroke="#475569" stroke-width="1" stroke-dasharray="2 2"/>
+            <circle cx="21" cy="15" r="3.5" stroke="#475569" stroke-width="1"/>
+          </g>
+          <!-- Trozos de galleta Oreo triturada encima -->
+          <rect x="81" y="84" width="7" height="6" rx="1.5" transform="rotate(-15 81 84)" fill="#1E293B"/>
+          <rect x="102" y="77" width="8" height="6" rx="1.5" transform="rotate(20 102 77)" fill="#0F172A"/>
+          <rect x="94" y="96" width="6" height="6" rx="1.5" transform="rotate(10 94 96)" fill="#1E293B"/>
+          <rect x="122" y="94" width="8" height="5" rx="1.5" transform="rotate(-25 122 94)" fill="#0F172A"/>
+          <rect x="142" y="90" width="6" height="6" rx="1.5" transform="rotate(18 142 90)" fill="#1E293B"/>
+          <circle cx="88" cy="104" r="2.2" fill="#334155"/>
+          <circle cx="114" cy="107" r="2" fill="#1E293B"/>
+          <circle cx="134" cy="104" r="2.3" fill="#0F172A"/>
+        </svg>
+      `,
+
+      // 3. Rol Nutella con Chispas de Chocolate ($65 MXN): Capa base de glaseado blanco de queso crema + líneas finas de Nutella aplicadas con manga pastelera + chispas de chocolate semiamargo
+      nutella: `
+        <svg class="w-44 h-44 mx-auto" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="166" rx="84" ry="22" fill="#F1F5F9"/>
+          <!-- Cuerpo del rol horneado -->
+          <path d="M46 122C46 87 74 63 110 63C146 63 174 87 174 122C174 148 148 162 110 162C72 162 46 148 46 122Z" fill="#DDA15E"/>
+          <path d="M110 72C80 72 56 91 56 117C56 138 78 152 110 152C142 152 164 138 164 117C164 91 140 72 110 72Z" stroke="#6F3811" stroke-width="4.5" stroke-linecap="round"/>
+          <!-- Capa base de glaseado blanco de queso crema -->
+          <path d="M71 82C84 71 98 67 114 68C130 69 147 75 156 87C162 95 165 106 161 114C158 120 153 116 151 110C148 102 143 107 141 117C140 126 133 128 130 118C127 108 120 108 117 121C114 132 105 133 103 121C101 109 93 109 90 119C87 127 80 126 78 116C77 107 71 104 67 112C63 118 57 116 58 106C59 96 63 88 71 82Z" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+          <!-- Líneas finas y definidas de Nutella aplicadas con manga pastelera en zigzag -->
+          <path d="M74 88L98 73L81 98L114 73L92 107L131 75L107 113L145 81L125 113L154 91L142 111" stroke="#4E2612" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Hilo de brillo sutil sobre los trazos de Nutella -->
+          <path d="M75 87.3L98 72.3M82 97.3L114 72.3M93 106.3L131 74.3M108 112.3L145 80.3M126 112.3L154 90.3" stroke="#854D2E" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+          <!-- Chispas de chocolate semiamargo encima -->
+          <path d="M87 82C87 79.2 89.8 76.5 89.8 76.5C89.8 76.5 92.6 79.2 92.6 82C92.6 83.8 91.3 85.2 89.8 85.2C88.3 85.2 87 83.8 87 82Z" fill="#1C0D06"/>
+          <path d="M108 77C108 74.2 110.8 71.5 110.8 71.5C110.8 71.5 113.6 74.2 113.6 77C113.6 78.8 112.3 80.2 110.8 80.2C109.3 80.2 108 78.8 108 77Z" fill="#1C0D06"/>
+          <path d="M128 82C128 79.2 130.8 76.5 130.8 76.5C130.8 76.5 133.6 79.2 133.6 82C133.6 83.8 132.3 85.2 130.8 85.2C129.3 85.2 128 83.8 128 82Z" fill="#1C0D06"/>
+          <path d="M97 96C97 93.2 99.8 90.5 99.8 90.5C99.8 90.5 102.6 93.2 102.6 96C102.6 97.8 101.3 99.2 99.8 99.2C98.3 99.2 97 97.8 97 96Z" fill="#1C0D06"/>
+          <path d="M119 95C119 92.2 121.8 89.5 121.8 89.5C121.8 89.5 124.6 92.2 124.6 95C124.6 96.8 123.3 98.2 121.8 98.2C120.3 98.2 119 96.8 119 95Z" fill="#1C0D06"/>
+          <path d="M139 97C139 94.2 141.8 91.5 141.8 91.5C141.8 91.5 144.6 94.2 144.6 97C144.6 98.8 143.3 100.2 141.8 100.2C140.3 100.2 139 98.8 139 97Z" fill="#1C0D06"/>
+          <path d="M77 98C77 95.2 79.8 92.5 79.8 92.5C79.8 92.5 82.6 95.2 82.6 98C82.6 99.8 81.3 101.2 79.8 101.2C78.3 101.2 77 99.8 77 98Z" fill="#1C0D06"/>
+          <path d="M108 110C108 107.2 110.8 104.5 110.8 104.5C110.8 104.5 113.6 107.2 113.6 110C113.6 111.8 112.3 113.2 110.8 113.2C109.3 113.2 108 111.8 108 110Z" fill="#1C0D06"/>
+        </svg>
+      `,
+
+      // 4. Rol Lotus ($65 MXN): Capa base de glaseado blanco de queso crema + únicamente una galleta rectangular Lotus entera encima + galleta Lotus triturada arriba
+      lotus: `
+        <svg class="w-44 h-44 mx-auto" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="110" cy="166" rx="84" ry="22" fill="#F1F5F9"/>
+          <!-- Cuerpo artesanal del rol horneado -->
+          <path d="M46 122C46 87 74 63 110 63C146 63 174 87 174 122C174 148 148 162 110 162C72 162 46 148 46 122Z" fill="#DDA15E"/>
+          <path d="M110 72C80 72 56 91 56 117C56 138 78 152 110 152C142 152 164 138 164 117C164 91 140 72 110 72Z" stroke="#6F3811" stroke-width="4.5" stroke-linecap="round"/>
+          <!-- Capa base de glaseado blanco de queso crema -->
+          <path d="M71 82C84 71 98 67 114 68C130 69 147 75 156 87C162 95 165 106 161 114C158 120 153 116 151 110C148 102 143 107 141 117C140 126 133 128 130 118C127 108 120 108 117 121C114 132 105 133 103 121C101 109 93 109 90 119C87 127 80 126 78 116C77 107 71 104 67 112C63 118 57 116 58 106C59 96 63 88 71 82Z" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+
+          <!-- ÚNICAMENTE UNA GALLETA LOTUS ENTERA RECTANGULAR CARAMELIZADA ENCIMA DEL GLASEADO -->
+          <g transform="translate(86, 48) rotate(-12)">
+            <!-- Sombra suave de la galleta -->
+            <rect x="2" y="4" width="54" height="30" rx="5" fill="#451A03" opacity="0.22"/>
+            <!-- Cuerpo galleta Lotus Biscoff -->
+            <rect x="0" y="0" width="54" height="30" rx="5" fill="#B45309" stroke="#78350F" stroke-width="1.4"/>
+            <!-- Borde labrado interior característico -->
+            <rect x="4" y="4" width="46" height="22" rx="3" stroke="#D97706" stroke-width="1.1" stroke-dasharray="2.5 1.5"/>
+            <!-- Relieve tipográfico estilizado Lotus -->
+            <line x1="14" y1="15" x2="40" y2="15" stroke="#FDE68A" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+          </g>
+
+          <!-- MIGAJAS DE GALLETA LOTUS TRITURADA ESPOLVOREADAS ARRIBA -->
+          <rect x="73" y="88" width="6" height="5" rx="1" transform="rotate(15 73 88)" fill="#B45309"/>
+          <rect x="92" y="92" width="7" height="5" rx="1" transform="rotate(-20 92 92)" fill="#92400E"/>
+          <rect x="115" y="90" width="6" height="5" rx="1" transform="rotate(25 115 90)" fill="#B45309"/>
+          <rect x="134" y="86" width="7" height="5" rx="1" transform="rotate(-12 134 86)" fill="#92400E"/>
+          <rect x="84" y="104" width="6" height="4.5" rx="1" transform="rotate(10 84 104)" fill="#78350F"/>
+          <rect x="105" y="105" width="7" height="5" rx="1" transform="rotate(-18 105 105)" fill="#B45309"/>
+          <rect x="126" y="102" width="6" height="5" rx="1" transform="rotate(14 126 102)" fill="#92400E"/>
+          <circle cx="99" cy="84" r="2" fill="#B45309"/>
+          <circle cx="123" cy="82" r="2.2" fill="#78350F"/>
+          <circle cx="79" cy="97" r="1.8" fill="#92400E"/>
+          <circle cx="117" cy="112" r="2" fill="#B45309"/>
+          <circle cx="139" cy="97" r="1.9" fill="#78350F"/>
+        </svg>
+      `
+    };
+
+    // ---------------------------------------------------------------------
+    // 2. CATÁLOGO ACTUALIZADO DE ROLES INDIVIDUALES EN MXN
+    // ---------------------------------------------------------------------
+    const PRODUCTS = [
+      {
+        id: 'rol-clasico',
+        name: 'Rol Clásico',
+        price: 50,
+        badge: 'Tradicional',
+        description: 'Rol de canela artesanal suave y esponjoso con glaseado cremoso de queso crema.',
+        svgKey: 'clasico'
+      },
+      {
+        id: 'rol-oreo',
+        name: 'Rol Oreo',
+        price: 60,
+        badge: 'Favorito',
+        description: 'Rol de canela con glaseado blanco de queso crema, mini galleta Oreo entera y galleta Oreo triturada.',
+        svgKey: 'oreo'
+      },
+      {
+        id: 'rol-nutella',
+        name: 'Rol Nutella con Chispas de Chocolate',
+        price: 65,
+        badge: 'Nuevo',
+        description: 'Rol de canela con glaseado blanco de queso crema, líneas de Nutella aplicadas con manga pastelera y chispas de chocolate semiamargo.',
+        svgKey: 'nutella'
+      },
+      {
+        id: 'rol-lotus',
+        name: 'Rol Lotus',
+        price: 65,
+        badge: 'Nuevo',
+        description: 'Rol de canela con glaseado blanco de queso crema, coronado únicamente con una galleta Lotus entera y galleta Lotus triturada arriba.',
+        svgKey: 'lotus'
+      }
+    ];
+
+    // Estado local de cantidad por tarjeta
+    const cardState = {};
+    PRODUCTS.forEach(p => {
+      cardState[p.id] = { qty: 1 };
+    });
+
+    // Estado global del carrito
+    let cart = [];
+    let lastGeneratedOrderText = '';
+    let lastWhatsAppUrl = '';
+
+    // ---------------------------------------------------------------------
+    // 3. RENDERIZADO DE TARJETAS DE PRODUCTOS
+    // ---------------------------------------------------------------------
+    function renderProducts() {
+      const grid = document.getElementById('products-grid');
+      grid.innerHTML = PRODUCTS.map(product => {
+        const state = cardState[product.id];
+
+        return `
+          <article class="bg-white rounded-3xl border border-slate-200/90 hover:border-cobalt/40 shadow-sm hover:shadow-lg hover:shadow-slate-200/50 transition-all duration-300 flex flex-col justify-between overflow-hidden group">
+            <div>
+              <!-- Lienzo superior de estudio para SVG -->
+              <div class="marble-surface relative pt-8 pb-6 px-6 border-b border-slate-100">
+                <span class="absolute top-4 left-4 bg-white border border-slate-200/80 text-cobalt text-[11px] font-bold px-3 py-1 rounded-full shadow-2xs">
+                  ${product.badge}
+                </span>
+                <div class="group-hover:scale-105 transition-transform duration-300">
+                  ${PRODUCT_SVGS[product.svgKey]}
+                </div>
+              </div>
+
+              <!-- Contenido de la tarjeta -->
+              <div class="p-6 pb-3">
+                <div class="flex items-start justify-between gap-3">
+                  <h3 class="font-display font-bold text-xl text-charcoal leading-snug">
+                    ${product.name}
+                  </h3>
+                  <span class="font-display font-extrabold text-xl text-cobalt shrink-0">
+                    $${product.price} <span class="text-xs font-semibold text-slate-400">MXN</span>
+                  </span>
+                </div>
+                <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
+                  ${product.description}
+                </p>
+              </div>
+            </div>
+
+            <!-- Controles de Cantidad y Botón Agregar -->
+            <div class="p-6 pt-3 mt-2 flex items-center gap-3">
+              <div class="inline-flex items-center bg-slate-100 rounded-full p-1 border border-slate-200/70">
+                <button type="button" onclick="changeCardQty('${product.id}', -1)" class="w-9 h-9 rounded-full bg-white text-charcoal hover:text-cobalt font-bold text-base flex items-center justify-center shadow-2xs transition-colors cursor-pointer" aria-label="Disminuir cantidad">−</button>
+                <span id="qty-display-${product.id}" class="w-9 text-center text-sm font-bold text-charcoal">${state.qty}</span>
+                <button type="button" onclick="changeCardQty('${product.id}', 1)" class="w-9 h-9 rounded-full bg-white text-charcoal hover:text-cobalt font-bold text-base flex items-center justify-center shadow-2xs transition-colors cursor-pointer" aria-label="Aumentar cantidad">+</button>
+              </div>
+
+              <button type="button" onclick="addToCart('${product.id}')" class="flex-1 bg-cobalt hover:bg-cobalt-700 active:scale-[0.98] text-white font-semibold text-sm py-3.5 px-5 rounded-full shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">
+                <span>Agregar al pedido</span>
+                <span id="btn-price-${product.id}" class="text-cobalt-100 text-xs font-bold">$${product.price * state.qty}</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Cambiar cantidad en la tarjeta antes de agregar
+    function changeCardQty(productId, delta) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      const nextQty = Math.max(1, Math.min(30, cardState[productId].qty + delta));
+      cardState[productId].qty = nextQty;
+
+      document.getElementById(`qty-display-${productId}`).textContent = nextQty;
+      document.getElementById(`btn-price-${productId}`).textContent = `$${product.price * nextQty}`;
+    }
+
+    // ---------------------------------------------------------------------
+    // 4. GESTIÓN DEL CARRITO DE COMPRAS
+    // ---------------------------------------------------------------------
+    function addToCart(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      const { qty } = cardState[productId];
+
+      const existingItem = cart.find(item => item.productId === product.id);
+      if (existingItem) {
+        existingItem.qty += qty;
+      } else {
+        cart.push({
+          productId: product.id,
+          name: product.name,
+          price: product.price,
+          qty: qty,
+          svgKey: product.svgKey
+        });
+      }
+
+      // Resetear selector de tarjeta a 1
+      cardState[productId].qty = 1;
+      document.getElementById(`qty-display-${productId}`).textContent = 1;
+      document.getElementById(`btn-price-${productId}`).textContent = `$${product.price}`;
+
+      updateCartUI();
+      showToast(`Agregado: ${qty} × ${product.name}`);
+    }
+
+    function updateCartItemQty(productId, delta) {
+      const index = cart.findIndex(item => item.productId === productId);
+      if (index === -1) return;
+
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+      updateCartUI();
+    }
+
+    function removeCartItem(productId) {
+      cart = cart.filter(item => item.productId !== productId);
+      updateCartUI();
+    }
+
+    function getSubtotal() {
+      return cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+    }
+
+    function getDeliveryDetails() {
+      const deliveryRadio = document.querySelector('input[name="deliveryType"]:checked');
+      const value = deliveryRadio ? deliveryRadio.value : 'pickup_gdl';
+
+      if (value === 'delivery_gdl_zpn') {
+        return {
+          value,
+          label: 'Envío a domicilio (Guadalajara / Zapopan)',
+          quoteText: 'Se cotiza al momento de mandar el WhatsApp',
+          isDelivery: true
+        };
+      }
+      return {
+        value: 'pickup_gdl',
+        label: 'Recoger en punto de entrega (Guadalajara)',
+        quoteText: '$0 MXN (Gratis)',
+        isDelivery: false
+      };
+    }
+
+    function updateCartUI() {
+      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = getSubtotal();
+      const delivery = getDeliveryDetails();
+
+      // Contadores en Header y Barra Flotante Móvil
+      document.getElementById('header-cart-count').textContent = totalItems;
+      document.getElementById('floating-cart-count').textContent = totalItems;
+      document.getElementById('floating-cart-total').textContent = `$${subtotal} MXN`;
+
+      const floatingBar = document.getElementById('floating-cart-bar');
+      if (totalItems > 0) {
+        floatingBar.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+      } else {
+        floatingBar.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+      }
+
+      // Renderizado dentro del Drawer
+      const emptyState = document.getElementById('empty-cart-state');
+      const itemsList = document.getElementById('cart-items-list');
+      const footer = document.getElementById('drawer-footer');
+
+      if (cart.length === 0) {
+        emptyState.classList.remove('hidden');
+        itemsList.innerHTML = '';
+        footer.classList.add('hidden');
+        switchDrawerStep('cart');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      footer.classList.remove('hidden');
+
+      itemsList.innerHTML = cart.map(item => `
+        <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80">
+          <div class="w-14 h-14 rounded-xl bg-white border border-slate-100 flex items-center justify-center shrink-0 overflow-hidden p-1">
+            <div class="scale-[0.35] origin-center">
+              ${PRODUCT_SVGS[item.svgKey]}
+            </div>
+          </div>
+
+          <div class="flex-1 min-w-0">
+            <h4 class="font-display font-bold text-sm text-charcoal leading-snug">${item.name}</h4>
+            <p class="text-xs font-semibold text-slate-500 mt-1">$${item.price * item.qty} MXN <span class="font-normal text-slate-400">($${item.price} c/u)</span></p>
+          </div>
+
+          <div class="flex flex-col items-end gap-2">
+            <button type="button" onclick="removeCartItem('${item.productId}')" class="text-slate-400 hover:text-red-500 transition-colors cursor-pointer" aria-label="Eliminar producto">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+              </svg>
+            </button>
+
+            <div class="inline-flex items-center bg-white rounded-full border border-slate-200 px-1 py-0.5">
+              <button type="button" onclick="updateCartItemQty('${item.productId}', -1)" class="w-6 h-6 text-xs font-bold text-charcoal hover:text-cobalt cursor-pointer">−</button>
+              <span class="w-6 text-center text-xs font-bold text-charcoal">${item.qty}</span>
+              <button type="button" onclick="updateCartItemQty('${item.productId}', 1)" class="w-6 h-6 text-xs font-bold text-charcoal hover:text-cobalt cursor-pointer">+</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      // Actualizar desglose de totales y aviso de cotización de envío
+      document.getElementById('summary-subtotal').textContent = `$${subtotal} MXN`;
+      document.getElementById('summary-shipping-label').textContent = 'Envío';
+      document.getElementById('summary-shipping').textContent = delivery.isDelivery
+        ? 'Se cotiza al momento de mandar el WhatsApp'
+        : 'Recoger en GDL ($0 MXN)';
+      document.getElementById('summary-total').innerHTML = delivery.isDelivery
+        ? `$${subtotal} MXN <span class="block text-[11px] font-semibold text-slate-500">(+ envío por cotizar)</span>`
+        : `$${subtotal} MXN`;
+    }
+
+    // ---------------------------------------------------------------------
+    // 5. CONTROL DEL DRAWER Y CHECKOUT
+    // ---------------------------------------------------------------------
+    function toggleCart(open) {
+      const backdrop = document.getElementById('cart-backdrop');
+      const drawer = document.getElementById('cart-drawer');
+
+      if (open) {
+        backdrop.classList.remove('hidden');
+        requestAnimationFrame(() => {
+          backdrop.classList.remove('opacity-0');
+          drawer.classList.remove('translate-x-full');
+        });
+        document.body.style.overflow = 'hidden';
+      } else {
+        backdrop.classList.add('opacity-0');
+        drawer.classList.add('translate-x-full');
+        setTimeout(() => {
+          backdrop.classList.add('hidden');
+        }, 300);
+        document.body.style.overflow = '';
+      }
+    }
+
+    function switchDrawerStep(step) {
+      const cartView = document.getElementById('cart-items-view');
+      const checkoutView = document.getElementById('checkout-form-view');
+      const btnProceed = document.getElementById('btn-proceed-checkout');
+      const btnConfirm = document.getElementById('btn-confirm-order');
+      const title = document.getElementById('drawer-title');
+      const subtitle = document.getElementById('drawer-subtitle');
+
+      if (step === 'checkout') {
+        cartView.classList.add('hidden');
+        checkoutView.classList.remove('hidden');
+        btnProceed.classList.add('hidden');
+        btnConfirm.classList.remove('hidden');
+        title.textContent = 'Datos de Entrega';
+        subtitle.textContent = 'Completa tu información para confirmar';
+      } else {
+        checkoutView.classList.add('hidden');
+        cartView.classList.remove('hidden');
+        btnConfirm.classList.add('hidden');
+        btnProceed.classList.remove('hidden');
+        title.textContent = 'Tu Pedido';
+        subtitle.textContent = 'Revisa tus roles antes de confirmar';
+      }
+    }
+
+    function handleDeliveryChange() {
+      const delivery = getDeliveryDetails();
+      const addressContainer = document.getElementById('address-field-container');
+
+      if (delivery.isDelivery) {
+        addressContainer.classList.remove('hidden');
+      } else {
+        addressContainer.classList.add('hidden');
+      }
+      updateCartUI();
+    }
+
+    // ---------------------------------------------------------------------
+    // 6. CONFIRMACIÓN DE PEDIDO, FOLIO ÚNICO Y WHATSAPP
+    // ---------------------------------------------------------------------
+    function submitOrder(event) {
+      event.preventDefault();
+
+      const errorBox = document.getElementById('checkout-error-box');
+      errorBox.classList.add('hidden');
+
+      if (cart.length === 0) {
+        errorBox.textContent = 'Tu carrito está vacío. Agrega al menos un rol para continuar.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      const name = document.getElementById('customer-name').value.trim();
+      const phone = document.getElementById('customer-phone').value.trim();
+      const delivery = getDeliveryDetails();
+      const address = document.getElementById('customer-address').value.trim();
+      const notes = document.getElementById('customer-notes').value.trim();
+      const payment = document.getElementById('payment-method').value;
+
+      if (!name) {
+        errorBox.textContent = 'Por favor ingresa tu nombre completo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      // Generar folio único #ROL-XXXX
+      const randomNum = Math.floor(1000 + Math.random() * 9000);
+      const folio = `#ROL-${randomNum}`;
+
+      const subtotal = getSubtotal();
+
+      const itemsLines = cart.map(item => {
+        return `• ${item.qty}x ${item.name} — $${item.price * item.qty} MXN`;
+      }).join('\n');
+
+      const deliveryText = delivery.isDelivery
+        ? `Envío a domicilio — El envío se cotiza al momento de mandar el WhatsApp${address ? `\nColonia / Referencia: ${address}` : ''}`
+        : `Recoger en punto de entrega (Guadalajara) — $0 MXN (Gratis)`;
+
+      const phoneLine = phone ? `\nTeléfono: ${phone}` : '';
+      const notesLine = notes ? `\nNotas: ${notes}` : '';
+      const totalLine = delivery.isDelivery
+        ? `Total productos: $${subtotal} MXN (+ envío por cotizar)`
+        : `Total: $${subtotal} MXN`;
+
+      const summaryText =
+`PEDIDO ROLETITO BAKERY — ${folio}
+----------------------------------------
+Cliente: ${name}${phoneLine}
+Modalidad: ${deliveryText}
+Método de pago: ${payment}${notesLine}
+----------------------------------------
+ROLES:
+${itemsLines}
+----------------------------------------
+Subtotal productos: $${subtotal} MXN
+Envío: ${delivery.quoteText}
+${totalLine}`;
+
+      lastGeneratedOrderText = summaryText;
+
+      // Construir enlace de WhatsApp prellenado hacia el número oficial 3318779897
+      const encodedMessage = encodeURIComponent(summaryText);
+      lastWhatsAppUrl = `https://wa.me/523318779897?text=${encodedMessage}`;
+
+      // Poblar modal de confirmación
+      document.getElementById('modal-folio-badge').textContent = folio;
+      document.getElementById('modal-order-summary').textContent = summaryText;
+      document.getElementById('btn-whatsapp-link').href = lastWhatsAppUrl;
+      document.getElementById('copy-btn-text').textContent = 'Copiar resumen del pedido';
+
+      // Cerrar drawer y mostrar modal
+      toggleCart(false);
+      const modal = document.getElementById('confirmation-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    // Descargar archivo index.html limpio listo para publicar en hosting
+    function downloadSiteHtml() {
+      const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'index.html';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      showToast('Descargando index.html listo para publicar');
+    }
+
+    // Copiar resumen usando document.execCommand('copy') para compatibilidad en iframes
+    function copyOrderSummary() {
+      const tempTextarea = document.createElement('textarea');
+      tempTextarea.value = lastGeneratedOrderText;
+      tempTextarea.style.position = 'fixed';
+      tempTextarea.style.left = '-9999px';
+      document.body.appendChild(tempTextarea);
+      tempTextarea.select();
+
+      try {
+        document.execCommand('copy');
+        document.getElementById('copy-btn-text').textContent = '¡Copiado!';
+        showToast('Resumen copiado al portapapeles');
+      } catch (err) {
+        showToast('No se pudo copiar automáticamente');
+      }
+
+      document.body.removeChild(tempTextarea);
+    }
+
+    function resetAfterOrder() {
+      const modal = document.getElementById('confirmation-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+
+      cart = [];
+      document.getElementById('checkout-form-view').reset();
+      handleDeliveryChange();
+      switchDrawerStep('cart');
+      updateCartUI();
+    }
+
+    // ---------------------------------------------------------------------
+    // 7. NOTIFICACIONES TOAST E INICIALIZACIÓN
+    // ---------------------------------------------------------------------
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById('toast-notification');
+      document.getElementById('toast-message').textContent = message;
+
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 2600);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderProducts();
+      updateCartUI();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "roletito-pedidos-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tienda pública de pedidos en línea para Roletito Bakery (Guadalajara y Zapopan)",
+  "scripts": {
+    "preview": "python3 -m http.server 8080",
+    "deploy": "npx -y vercel --prod"
+  }
+}
