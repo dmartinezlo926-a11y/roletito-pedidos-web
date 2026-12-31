@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Roletito Bakery | Roles de Canela Artesanales en Guadalajara y Zapopan</title>
-  <meta name="description" content="Pide en línea los mejores roles de canela artesanales en Guadalajara y Zapopan. Sabores Clásico, Oreo, Nutella con Chispas de Chocolate y Lotus recién horneados.">
+  <meta name="description" content="Pide en línea los mejores roles de canela artesanales en Guadalajara y Zapopan. Pedidos domingos, martes y jueves; entregas lunes, miércoles y viernes.">
   <meta name="keywords" content="Roletito Bakery, roles de canela Guadalajara, roles de canela Zapopan, postres a domicilio Guadalajara, rol Lotus, rol Nutella, rol Oreo">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Roletito Bakery">
@@ -19,10 +19,8 @@
   <meta property="og:locale" content="es_MX">
   <meta property="og:site_name" content="Roletito Bakery">
   <meta property="og:title" content="Roletito Bakery | Roles de Canela Artesanales en Guadalajara">
-  <meta property="og:description" content="Roles de canela suaves por dentro y preparados al momento: Clásico, Oreo, Nutella con Chispas de Chocolate y Lotus. Pedidos en línea con entrega en GDL y Zapopan.">
-  <meta property="og:image" content="https://roletito-bakery.vercel.app/img/hero-v2.jpg">
-  <meta property="og:image:width" content="1000">
-  <meta property="og:image:height" content="1000">
+  <meta property="og:description" content="Roles de canela suaves por dentro y preparados al momento: Clásico, Oreo, Nutella con Chispas de Chocolate y Lotus. Pedidos Dom/Mar/Jue · Entregas Lun/Mié/Vie en GDL y Zapopan.">
+  <meta property="og:image" content="https://roletito-bakery.vercel.app/img/clasico-v3.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
   <!-- Datos Estructurados JSON-LD Schema.org Bakery -->
@@ -32,8 +30,8 @@
     "@type": "Bakery",
     "name": "Roletito Bakery",
     "url": "https://roletito-bakery.vercel.app/",
-    "image": "https://roletito-bakery.vercel.app/img/hero-v2.jpg",
-    "description": "Panadería artesanal especializada en roles de canela recién horneados en Guadalajara y Zapopan, Jalisco.",
+    "image": "https://roletito-bakery.vercel.app/img/clasico-v3.jpg",
+    "description": "Panadería artesanal especializada en roles de canela recién horneados en Guadalajara y Zapopan, Jalisco. Pedidos domingos, martes y jueves; entregas lunes, miércoles y viernes.",
     "telephone": "+52-33-1877-9897",
     "priceRange": "$50 - $65 MXN",
     "servesCuisine": "Repostería Artesanal y Roles de Canela",
@@ -82,7 +80,6 @@
     }
   </script>
   <style>
-    /* Superficie mármol Carrara minimalista */
     .marble-surface {
       background-color: #ffffff;
       background-image:
@@ -92,7 +89,6 @@
         linear-gradient(135deg, #ffffff 0%, #f8fafc 52%, #ffffff 100%);
     }
 
-    /* Animación sutil para badge del carrito */
     @keyframes cartPop {
       0% { transform: scale(1); }
       45% { transform: scale(1.22); }
@@ -102,7 +98,6 @@
       animation: cartPop 0.32s cubic-bezier(0.34, 1.56, 0.64, 1);
     }
 
-    /* Sombra editorial limpia */
     .studio-card {
       box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 32px -12px rgba(15, 23, 42, 0.08);
     }
@@ -118,46 +113,36 @@
 </head>
 <body class="bg-white text-charcoal antialiased selection:bg-cobalt selection:text-white">
 
-  <!-- =====================================================================
-       BARRA SUPERIOR DE AVISO SUTIL
-  ====================================================================== -->
-  <div class="bg-charcoal text-white text-[11px] sm:text-xs font-medium py-2 px-4 text-center tracking-wide">
-    <span class="inline-flex items-center gap-2">
+  <!-- Barra superior con calendario de pedidos y entregas -->
+  <div class="bg-charcoal text-white text-[11px] sm:text-xs font-medium py-2.5 px-4 text-center tracking-wide">
+    <span class="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
       <span class="w-1.5 h-1.5 rounded-full bg-blue-400"></span>
-      Horneados al momento en Guadalajara &amp; Zapopan · El envío a domicilio se cotiza al mandar tu WhatsApp
+      <span><strong>Pedidos:</strong> Domingos, Martes y Jueves</span>
+      <span class="text-slate-500">·</span>
+      <span><strong>Entregas:</strong> Lunes, Miércoles y Viernes</span>
+      <span class="text-slate-500 hidden sm:inline">·</span>
+      <span class="hidden sm:inline">Guadalajara &amp; Zapopan</span>
     </span>
   </div>
 
-  <!-- =====================================================================
-       HEADER STICKY CON EFECTO CRISTAL
-  ====================================================================== -->
+  <!-- Header limpio sin isotipo azul -->
   <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-xl border-b border-slate-200/70">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
-      <!-- Marca / Logotipo -->
-      <a href="#" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-2xl bg-cobalt flex items-center justify-center shadow-sm shadow-cobalt/25 group-hover:scale-105 transition-transform">
-          <svg class="w-6 h-6 text-white" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
-            <path d="M16 16c0-1.5 1.3-2.6 2.8-2.6 2.5 0 4.4 2.1 4.4 4.7 0 3.9-3.2 7-7.2 7-5.3 0-9.6-4.3-9.6-9.6 0-6.8 5.5-12.3 12.3-12.3 4.8 0 9.1 2.7 11.1 6.8" />
-          </svg>
-        </div>
-        <div>
-          <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight text-charcoal block leading-none">
-            Roletito Bakery<span class="text-cobalt">.</span>
-          </span>
-          <span class="text-[10px] sm:text-[11px] font-semibold text-slate-400 tracking-[0.14em] uppercase mt-0.5 block">
-            Guadalajara · Jalisco
-          </span>
-        </div>
+      <a href="#" class="group">
+        <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight text-charcoal block leading-none">
+          Roletito Bakery<span class="text-cobalt">.</span>
+        </span>
+        <span class="text-[10px] sm:text-[11px] font-semibold text-slate-400 tracking-[0.14em] uppercase mt-1 block">
+          Guadalajara · Jalisco
+        </span>
       </a>
 
-      <!-- Navegación escritorio -->
       <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
         <a href="#catalogo" class="hover:text-cobalt transition-colors">Menú</a>
-        <a href="#como-pedir" class="hover:text-cobalt transition-colors">Cómo pedir</a>
+        <a href="#como-pedir" class="hover:text-cobalt transition-colors">Días y entregas</a>
         <a href="#contacto" class="hover:text-cobalt transition-colors">Contacto</a>
       </nav>
 
-      <!-- Botón Carrito en Header -->
       <button onclick="toggleCart(true)" class="relative inline-flex items-center gap-2.5 bg-cobalt hover:bg-cobalt-700 active:scale-[0.98] text-white font-semibold text-sm px-4 sm:px-5 py-2.5 rounded-full shadow-md shadow-cobalt/20 transition-all cursor-pointer" aria-label="Abrir carrito de compras">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
@@ -168,105 +153,61 @@
     </div>
   </header>
 
-  <!-- =====================================================================
-       HERO EDITORIAL DE ESTUDIO
-  ====================================================================== -->
+  <!-- Hero editorial centrado (sin foto de 3 roles ni textos eliminados) -->
   <section class="marble-surface border-b border-slate-100 overflow-hidden">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-16 lg:py-22">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 py-12 sm:py-20 text-center space-y-6">
+      <!-- Estado dinámico del día de pedidos -->
+      <div id="order-day-pill" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-cobalt-100 text-cobalt text-xs font-semibold tracking-wide shadow-2xs">
+        <span class="w-2 h-2 rounded-full bg-cobalt animate-pulse"></span>
+        <span id="order-day-pill-text">Pedidos Domingos, Martes y Jueves · Entregas Lunes, Miércoles y Viernes</span>
+      </div>
 
-        <!-- Columna Editorial de Texto -->
-        <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-cobalt-100 text-cobalt text-xs font-semibold tracking-wide shadow-2xs">
-            <span class="w-2 h-2 rounded-full bg-cobalt animate-pulse"></span>
-            Repostería artesanal bajo pedido · GDL &amp; Zapopan
-          </div>
+      <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[58px] text-charcoal tracking-tight leading-[1.06]">
+        Roles de canela artesanales,
+        <span class="font-editorial italic font-normal text-cobalt text-[1.12em] tracking-normal">suaves por dentro</span>
+        y hechos al momento.
+      </h1>
 
-          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[56px] text-charcoal tracking-tight leading-[1.06]">
-            Roles de canela artesanales,
-            <span class="font-editorial italic font-normal text-cobalt text-[1.12em] tracking-normal">suaves por dentro</span>
-            y hechos al momento.
-          </h1>
+      <p class="text-slate-600 text-base sm:text-[17px] max-w-2xl mx-auto leading-relaxed">
+        Masa esponjosa de mantequilla pura, canela aromática y nuestro glaseado cremoso de queso crema. Elige tus sabores individuales favoritos y envía tu pedido directo a WhatsApp en menos de un minuto.
+      </p>
 
-          <p class="text-slate-600 text-base sm:text-[17px] max-w-xl mx-auto lg:mx-0 leading-relaxed">
-            Masa esponjosa de mantequilla pura, canela aromática y nuestro glaseado cremoso de queso crema. Elige tus sabores individuales favoritos y envía tu pedido directo a WhatsApp en menos de un minuto.
-          </p>
-
-          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-1">
-            <a href="#catalogo" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-cobalt hover:bg-cobalt-700 text-white font-semibold px-8 py-4 rounded-full shadow-lg shadow-cobalt/20 transition-all hover:-translate-y-0.5">
-              <span>Ver menú de roles</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
-              </svg>
-            </a>
-            <button onclick="toggleCart(true)" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-charcoal border border-slate-200 font-semibold px-7 py-4 rounded-full transition-all cursor-pointer">
-              <span>Revisar mi carrito</span>
-            </button>
-          </div>
-
-          <!-- Métricas / Confianza -->
-          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200/80 max-w-md mx-auto lg:mx-0">
-            <div>
-              <p class="font-display font-extrabold text-xl text-charcoal">4 Sabores</p>
-              <p class="text-xs text-slate-500 mt-0.5">Roles individuales</p>
-            </div>
-            <div>
-              <p class="font-display font-extrabold text-xl text-cobalt">$50–$65</p>
-              <p class="text-xs text-slate-500 mt-0.5">Precios en MXN</p>
-            </div>
-            <div>
-              <p class="font-display font-extrabold text-xl text-charcoal">Al instante</p>
-              <p class="text-xs text-slate-500 mt-0.5">Pedido por WhatsApp</p>
-            </div>
-          </div>
+      <!-- Tarjeta clara de días de pedido y entrega -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 max-w-xl mx-auto pt-1">
+        <div class="bg-white border border-slate-200/90 rounded-2xl px-5 py-3.5 text-left shadow-2xs">
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-cobalt">Días para hacer pedido</p>
+          <p class="font-display font-bold text-base text-charcoal mt-0.5">Domingos, Martes y Jueves</p>
         </div>
-
-        <!-- Columna Fotografía Editorial Hero -->
-        <div class="lg:col-span-6 flex justify-center">
-          <div class="relative w-full max-w-[500px]">
-            <!-- Halo azul sutil de fondo -->
-            <div class="absolute -inset-4 bg-gradient-to-tr from-cobalt/10 via-blue-50/40 to-transparent rounded-[40px] blur-2xl -z-10"></div>
-
-            <!-- Marco fotográfico limpio -->
-            <div class="relative rounded-[32px] overflow-hidden bg-white border border-slate-200/90 shadow-2xl shadow-slate-900/10 aspect-square">
-              <img
-                src="img/hero-v2.jpg"
-                alt="Roles de canela artesanales recién horneados de Roletito Bakery con glaseado de queso crema"
-                class="w-full h-full object-cover"
-                fetchpriority="high"
-              >
-
-              <!-- Etiqueta flotante superior izquierda -->
-              <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md border border-white/80 text-charcoal text-xs font-bold px-3.5 py-2 rounded-full shadow-md flex items-center gap-2">
-                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-                <span>Recién horneados</span>
-              </div>
-
-              <!-- Tarjeta flotante inferior -->
-              <div class="absolute bottom-4 inset-x-4 bg-white/92 backdrop-blur-md border border-white/80 rounded-2xl px-4 py-3 shadow-lg flex items-center justify-between gap-3">
-                <div>
-                  <p class="font-display font-bold text-sm text-charcoal">Desde $50 MXN por rol</p>
-                  <p class="text-[11px] text-slate-500">Recoger gratis en GDL · Envío cotizado en WhatsApp</p>
-                </div>
-                <a href="#catalogo" class="shrink-0 w-9 h-9 rounded-full bg-cobalt text-white flex items-center justify-center hover:bg-cobalt-700 transition-colors" aria-label="Ir al menú">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </div>
+        <div class="bg-white border border-slate-200/90 rounded-2xl px-5 py-3.5 text-left shadow-2xs">
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-emerald-700">Días de entrega</p>
+          <p class="font-display font-bold text-base text-charcoal mt-0.5">Lunes, Miércoles y Viernes</p>
         </div>
+      </div>
 
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+        <a href="#catalogo" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-cobalt hover:bg-cobalt-700 text-white font-semibold px-8 py-4 rounded-full shadow-lg shadow-cobalt/20 transition-all hover:-translate-y-0.5">
+          <span>Ver menú de roles</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </a>
+        <button onclick="toggleCart(true)" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-charcoal border border-slate-200 font-semibold px-7 py-4 rounded-full transition-all cursor-pointer">
+          <span>Revisar mi carrito</span>
+        </button>
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       CATÁLOGO DE ROLES INDIVIDUALES CON FOTOGRAFÍA DE ESTUDIO
-  ====================================================================== -->
+  <!-- Banner de aviso cuando hoy no es día de pedido -->
+  <div id="closed-day-banner" class="hidden bg-amber-50 border-b border-amber-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex flex-col sm:flex-row items-center justify-center gap-2 text-center text-xs sm:text-sm text-amber-900">
+      <span class="font-bold">Hoy no se reciben pedidos.</span>
+      <span>Solo recibimos pedidos los <strong>domingos, martes y jueves</strong> para entregar los <strong>lunes, miércoles y viernes</strong>. <span id="closed-day-next"></span></span>
+    </div>
+  </div>
+
+  <!-- Catálogo de Roles -->
   <main id="catalogo" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
-    <!-- Encabezado de Sección -->
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-12">
       <div>
         <span class="inline-flex items-center gap-2 text-cobalt font-bold text-xs uppercase tracking-[0.18em]">
@@ -282,67 +223,44 @@
       </p>
     </div>
 
-    <!-- Grid de Productos -->
-    <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 gap-7 sm:gap-9">
-      <!-- Tarjetas inyectadas vía JS -->
-    </div>
+    <div id="products-grid" class="grid grid-cols-1 md:grid-cols-2 gap-7 sm:gap-9"></div>
   </main>
 
-  <!-- =====================================================================
-       SECCIÓN CÓMO PEDIR & MODALIDADES DE ENTREGA
-  ====================================================================== -->
+  <!-- Cómo hacer tu pedido y calendario -->
   <section id="como-pedir" class="marble-surface border-t border-slate-200/70 py-16 sm:py-24">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="text-center max-w-xl mx-auto mb-14">
-        <span class="text-cobalt font-bold text-xs uppercase tracking-[0.18em]">Proceso Rápido</span>
+        <span class="text-cobalt font-bold text-xs uppercase tracking-[0.18em]">Días de Pedido y Entrega</span>
         <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-charcoal tracking-tight mt-2">
           Tu pedido en <span class="font-editorial italic font-normal text-cobalt text-[1.12em]">3 simples pasos</span>
         </h2>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
-        <!-- Paso 1 -->
         <div class="bg-white rounded-3xl p-7 border border-slate-200/80 studio-card transition-all">
-          <div class="w-12 h-12 rounded-2xl bg-cobalt text-white font-display font-extrabold text-base flex items-center justify-center mb-5 shadow-md shadow-cobalt/20">
-            01
-          </div>
-          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Selecciona tus roles</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            Agrega al carrito los sabores y cantidades que quieras: Clásico, Oreo, Nutella con Chispas de Chocolate o Lotus.
-          </p>
+          <div class="w-12 h-12 rounded-2xl bg-cobalt text-white font-display font-extrabold text-base flex items-center justify-center mb-5 shadow-md shadow-cobalt/20">01</div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Haz tu pedido Dom, Mar o Jue</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Solo recibimos pedidos los <strong>domingos, martes y jueves</strong>. Selecciona tus sabores favoritos: Clásico, Oreo, Nutella con Chispas o Lotus.</p>
         </div>
 
-        <!-- Paso 2 -->
         <div class="bg-white rounded-3xl p-7 border border-slate-200/80 studio-card transition-all">
-          <div class="w-12 h-12 rounded-2xl bg-cobalt text-white font-display font-extrabold text-base flex items-center justify-center mb-5 shadow-md shadow-cobalt/20">
-            02
-          </div>
-          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Elige entrega y pago</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            Recoge gratis en punto de entrega en Guadalajara o pide envío a domicilio en GDL y Zapopan. El envío se cotiza al momento de mandar el WhatsApp.
-          </p>
+          <div class="w-12 h-12 rounded-2xl bg-cobalt text-white font-display font-extrabold text-base flex items-center justify-center mb-5 shadow-md shadow-cobalt/20">02</div>
+          <h3 class="font-display font-bold text-lg text-charcoal mb-2">Entregas Lun, Mié y Vie</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Entregamos al día siguiente (<strong>lunes, miércoles y viernes</strong>). Recoge gratis en punto de entrega en GDL o cotiza envío a domicilio por WhatsApp.</p>
         </div>
 
-        <!-- Paso 3 -->
         <div class="bg-white rounded-3xl p-7 border border-slate-200/80 studio-card transition-all">
-          <div class="w-12 h-12 rounded-2xl bg-cobalt text-white font-display font-extrabold text-base flex items-center justify-center mb-5 shadow-md shadow-cobalt/20">
-            03
-          </div>
+          <div class="w-12 h-12 rounded-2xl bg-cobalt text-white font-display font-extrabold text-base flex items-center justify-center mb-5 shadow-md shadow-cobalt/20">03</div>
           <h3 class="font-display font-bold text-lg text-charcoal mb-2">Confirma por WhatsApp</h3>
-          <p class="text-sm text-slate-600 leading-relaxed">
-            Recibe tu folio único al instante y mándanos el resumen en un clic por WhatsApp para cotizar tu envío y preparar tus roles recién hechos.
-          </p>
+          <p class="text-sm text-slate-600 leading-relaxed">Recibe tu folio único al instante y envíanos el resumen en un clic por WhatsApp para cotizar tu envío y agendar tu entrega.</p>
         </div>
       </div>
 
-      <!-- Banda CTA directa WhatsApp -->
       <div class="mt-12 rounded-3xl bg-charcoal text-white p-7 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl shadow-slate-900/10">
         <div class="text-center md:text-left">
           <p class="text-blue-300 text-xs font-bold uppercase tracking-[0.16em] mb-1.5">Atención directa · Guadalajara &amp; Zapopan</p>
           <h3 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight">¿Tienes un evento o pedido especial?</h3>
-          <p class="text-slate-300 text-sm sm:text-base mt-1.5 max-w-xl">
-            Escríbenos directo por WhatsApp y con gusto coordinamos horario, cantidad y cotización de entrega.
-          </p>
+          <p class="text-slate-300 text-sm sm:text-base mt-1.5 max-w-xl">Escríbenos directo por WhatsApp y con gusto coordinamos horario, cantidad y cotización de entrega.</p>
         </div>
         <a href="https://wa.me/523318779897" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-2.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold text-sm sm:text-base px-7 py-3.5 rounded-full shadow-lg transition-all hover:-translate-y-0.5">
           <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
@@ -354,15 +272,12 @@
     </div>
   </section>
 
-  <!-- =====================================================================
-       FOOTER & CONTACTO
-  ====================================================================== -->
   <footer id="contacto" class="bg-white border-t border-slate-200/80 py-10 pb-24 sm:pb-10">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-5 text-sm text-slate-500">
       <div class="flex flex-col sm:flex-row items-center gap-2.5 text-center sm:text-left">
         <span class="font-display font-extrabold text-lg text-charcoal">Roletito Bakery<span class="text-cobalt">.</span></span>
         <span class="hidden sm:inline text-slate-300">·</span>
-        <span>Roles de canela artesanales en Guadalajara y Zapopan, Jalisco</span>
+        <span>Pedidos Dom/Mar/Jue · Entregas Lun/Mié/Vie · Guadalajara y Zapopan</span>
       </div>
       <a href="https://wa.me/523318779897" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-cobalt hover:text-cobalt-700 font-semibold transition-colors">
         <span>WhatsApp Directo (33 1877 9897)</span>
@@ -373,9 +288,6 @@
     </div>
   </footer>
 
-  <!-- =====================================================================
-       BOTÓN FLOTANTE MÓVIL PARA CARRITO
-  ====================================================================== -->
   <div id="floating-cart-bar" class="fixed bottom-4 inset-x-4 sm:hidden z-30 transition-all duration-300 translate-y-24 opacity-0 pointer-events-none">
     <button onclick="toggleCart(true)" class="w-full bg-cobalt text-white font-semibold py-4 px-5 rounded-2xl shadow-xl shadow-cobalt/30 flex items-center justify-between cursor-pointer">
       <div class="flex items-center gap-2.5">
@@ -386,9 +298,6 @@
     </button>
   </div>
 
-  <!-- =====================================================================
-       TOAST DE NOTIFICACIÓN
-  ====================================================================== -->
   <div id="toast-notification" class="fixed bottom-20 sm:bottom-6 right-4 sm:right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
     <div class="bg-charcoal text-white px-4 py-3 rounded-2xl shadow-2xl flex items-center gap-3 text-sm font-medium border border-slate-700/80">
       <span class="w-6 h-6 rounded-full bg-cobalt flex items-center justify-center text-white shrink-0">
@@ -400,12 +309,9 @@
     </div>
   </div>
 
-  <!-- =====================================================================
-       LIGHTBOX PARA VER FOTO DEL ROL EN GRANDE
-  ====================================================================== -->
   <div id="photo-lightbox" onclick="closePhotoModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm">
     <div onclick="event.stopPropagation()" class="bg-white rounded-3xl overflow-hidden max-w-xl w-full shadow-2xl border border-slate-200">
-      <div class="relative bg-slate-100 aspect-[4/3]">
+      <div class="relative bg-white aspect-[4/3]">
         <img id="lightbox-img" src="" alt="" class="w-full h-full object-cover">
         <button type="button" onclick="closePhotoModal()" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 hover:bg-white text-charcoal flex items-center justify-center shadow-md cursor-pointer" aria-label="Cerrar vista ampliada">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
@@ -423,18 +329,13 @@
     </div>
   </div>
 
-  <!-- =====================================================================
-       DRAWER LATERAL: CARRITO & CHECKOUT INTEGRADO
-  ====================================================================== -->
   <div id="cart-backdrop" onclick="toggleCart(false)" class="fixed inset-0 bg-slate-900/45 backdrop-blur-xs z-50 hidden transition-opacity opacity-0"></div>
 
   <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 ease-out flex flex-col">
-
-    <!-- Header del Drawer -->
     <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between bg-white shrink-0">
       <div>
         <h3 id="drawer-title" class="font-display font-extrabold text-xl text-charcoal">Tu Pedido</h3>
-        <p id="drawer-subtitle" class="text-xs text-slate-500">Revisa tus roles antes de confirmar</p>
+        <p id="drawer-subtitle" class="text-xs text-slate-500">Pedidos Dom, Mar y Jue · Entregas Lun, Mié y Vie</p>
       </div>
       <button onclick="toggleCart(false)" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition-colors cursor-pointer" aria-label="Cerrar carrito">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -443,8 +344,11 @@
       </button>
     </div>
 
-    <!-- VISTA 1: LISTA DE ARTÍCULOS EN CARRITO -->
     <div id="cart-items-view" class="flex-1 overflow-y-auto p-6 space-y-4">
+      <div id="drawer-closed-notice" class="hidden bg-amber-50 border border-amber-200 text-amber-900 text-xs leading-relaxed px-3.5 py-3 rounded-xl">
+        <strong>Pedidos cerrados hoy.</strong> Solo recibimos pedidos los <strong>domingos, martes y jueves</strong> para entregas en <strong>lunes, miércoles y viernes</strong>. <span id="drawer-closed-next"></span>
+      </div>
+
       <div id="empty-cart-state" class="h-full flex flex-col items-center justify-center text-center py-12">
         <div class="w-16 h-16 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mb-4">
           <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
@@ -452,18 +356,12 @@
           </svg>
         </div>
         <h4 class="font-display font-bold text-lg text-charcoal">Tu pedido está vacío</h4>
-        <p class="text-sm text-slate-500 max-w-xs mt-1 mb-6">
-          Agrega tus roles individuales favoritos del menú para comenzar tu orden.
-        </p>
-        <button onclick="toggleCart(false)" class="bg-cobalt hover:bg-cobalt-700 text-white text-sm font-semibold px-6 py-2.5 rounded-full transition-colors cursor-pointer">
-          Explorar menú
-        </button>
+        <p class="text-sm text-slate-500 max-w-xs mt-1 mb-6">Agrega tus roles individuales favoritos del menú para comenzar tu orden.</p>
+        <button onclick="toggleCart(false)" class="bg-cobalt hover:bg-cobalt-700 text-white text-sm font-semibold px-6 py-2.5 rounded-full transition-colors cursor-pointer">Explorar menú</button>
       </div>
-
       <div id="cart-items-list" class="space-y-3.5"></div>
     </div>
 
-    <!-- VISTA 2: FORMULARIO DE CHECKOUT -->
     <form id="checkout-form-view" onsubmit="submitOrder(event)" class="hidden flex-1 overflow-y-auto p-6 space-y-4">
       <button type="button" onclick="switchDrawerStep('cart')" class="inline-flex items-center gap-1.5 text-xs font-semibold text-cobalt hover:text-cobalt-700 mb-1 cursor-pointer">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
@@ -473,6 +371,16 @@
       </button>
 
       <div id="checkout-error-box" class="hidden bg-red-50 border border-red-200 text-red-700 text-xs font-medium px-3.5 py-2.5 rounded-xl"></div>
+
+      <div>
+        <label for="delivery-day" class="block text-xs font-semibold text-charcoal mb-1.5">Día de entrega *</label>
+        <select id="delivery-day" class="w-full px-3.5 py-2.5 text-sm bg-cobalt-50/70 border border-cobalt-200 text-charcoal font-semibold rounded-xl focus:outline-none focus:bg-white focus:border-cobalt transition-colors">
+          <option value="Lunes">Lunes</option>
+          <option value="Miércoles">Miércoles</option>
+          <option value="Viernes">Viernes</option>
+        </select>
+        <p class="text-[11px] text-slate-500 mt-1">Pedidos: Dom, Mar y Jue · Entregas: Lun, Mié y Vie</p>
+      </div>
 
       <div>
         <label for="customer-name" class="block text-xs font-semibold text-charcoal mb-1.5">Nombre completo *</label>
@@ -531,7 +439,6 @@
       </div>
     </form>
 
-    <!-- Footer del Drawer -->
     <div id="drawer-footer" class="hidden border-t border-slate-200 p-6 bg-slate-50/90 shrink-0 space-y-3">
       <div class="space-y-1.5 text-sm">
         <div class="flex justify-between text-slate-600">
@@ -548,20 +455,11 @@
         </div>
       </div>
 
-      <button id="btn-proceed-checkout" onclick="switchDrawerStep('checkout')" class="w-full bg-cobalt hover:bg-cobalt-700 active:scale-[0.99] text-white font-semibold py-3.5 rounded-full shadow-md shadow-cobalt/20 transition-all cursor-pointer">
-        Continuar con mis datos
-      </button>
-
-      <button id="btn-confirm-order" type="submit" form="checkout-form-view" class="hidden w-full bg-cobalt hover:bg-cobalt-700 active:scale-[0.99] text-white font-semibold py-3.5 rounded-full shadow-md shadow-cobalt/20 transition-all cursor-pointer">
-        Confirmar y enviar pedido
-      </button>
+      <button id="btn-proceed-checkout" onclick="switchDrawerStep('checkout')" class="w-full bg-cobalt hover:bg-cobalt-700 active:scale-[0.99] text-white font-semibold py-3.5 rounded-full shadow-md shadow-cobalt/20 transition-all cursor-pointer disabled:bg-slate-300 disabled:shadow-none disabled:cursor-not-allowed">Continuar con mis datos</button>
+      <button id="btn-confirm-order" type="submit" form="checkout-form-view" class="hidden w-full bg-cobalt hover:bg-cobalt-700 active:scale-[0.99] text-white font-semibold py-3.5 rounded-full shadow-md shadow-cobalt/20 transition-all cursor-pointer disabled:bg-slate-300 disabled:shadow-none disabled:cursor-not-allowed">Confirmar y enviar pedido</button>
     </div>
-
   </aside>
 
-  <!-- =====================================================================
-       MODAL DE CONFIRMACIÓN DE PEDIDO (FOLIO + COPIAR + WHATSAPP)
-  ====================================================================== -->
   <div id="confirmation-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/55 backdrop-blur-xs">
     <div class="bg-white w-full max-w-lg rounded-3xl shadow-2xl border border-slate-200 overflow-hidden">
       <div class="bg-cobalt text-white px-6 py-6 text-center relative">
@@ -570,13 +468,9 @@
             <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
           </svg>
         </div>
-        <span id="modal-folio-badge" class="inline-block bg-white text-cobalt font-display font-extrabold text-xs px-3.5 py-1 rounded-full tracking-wider uppercase mb-2">
-          #ROL-0000
-        </span>
+        <span id="modal-folio-badge" class="inline-block bg-white text-cobalt font-display font-extrabold text-xs px-3.5 py-1 rounded-full tracking-wider uppercase mb-2">#ROL-0000</span>
         <h3 class="font-display font-extrabold text-2xl">¡Pedido listo para hornear!</h3>
-        <p class="text-cobalt-100 text-xs sm:text-sm mt-1">
-          Envía tu resumen por WhatsApp o cópialo con un clic para confirmar tu orden.
-        </p>
+        <p class="text-cobalt-100 text-xs sm:text-sm mt-1">Envía tu resumen por WhatsApp o cópialo con un clic para confirmar tu orden.</p>
       </div>
 
       <div class="p-6 space-y-4 max-h-[60vh] overflow-y-auto">
@@ -600,17 +494,31 @@
           </a>
         </div>
 
-        <button onclick="resetAfterOrder()" class="w-full text-center text-xs font-semibold text-slate-500 hover:text-charcoal py-2 cursor-pointer">
-          Cerrar y hacer un nuevo pedido
-        </button>
+        <button onclick="resetAfterOrder()" class="w-full text-center text-xs font-semibold text-slate-500 hover:text-charcoal py-2 cursor-pointer">Cerrar y hacer un nuevo pedido</button>
       </div>
     </div>
   </div>
 
-  <!-- =====================================================================
-       LÓGICA DE CATÁLOGO, CARRITO, LIGHTBOX Y WHATSAPP
-  ====================================================================== -->
   <script>
+    // Días permitidos de pedido: 0 = Domingo, 2 = Martes, 4 = Jueves
+    // Días de entrega correspondientes: 1 = Lunes, 3 = Miércoles, 5 = Viernes
+    function getOrderScheduleStatus() {
+      const day = new Date().getDay();
+      if (day === 0) return { open: true, todayLabel: 'Domingo', deliveryDay: 'Lunes', nextOrderLabel: '' };
+      if (day === 2) return { open: true, todayLabel: 'Martes', deliveryDay: 'Miércoles', nextOrderLabel: '' };
+      if (day === 4) return { open: true, todayLabel: 'Jueves', deliveryDay: 'Viernes', nextOrderLabel: '' };
+      const nextMap = {
+        1: { nextOrder: 'mañana Martes', deliveryDay: 'Miércoles' },
+        3: { nextOrder: 'mañana Jueves', deliveryDay: 'Viernes' },
+        5: { nextOrder: 'el Domingo', deliveryDay: 'Lunes' },
+        6: { nextOrder: 'mañana Domingo', deliveryDay: 'Lunes' }
+      };
+      const next = nextMap[day] || { nextOrder: 'el próximo día de pedido', deliveryDay: 'Lunes' };
+      return { open: false, todayLabel: '', deliveryDay: next.deliveryDay, nextOrderLabel: `Vuelve ${next.nextOrder} para ordenar (entrega ${next.deliveryDay}).` };
+    }
+
+    const SCHEDULE = getOrderScheduleStatus();
+
     const PRODUCTS = [
       {
         id: 'rol-clasico',
@@ -627,8 +535,8 @@
         price: 60,
         badge: 'Favorito',
         image: 'img/oreo-v5.jpg',
-        alt: 'Rol de canela Oreo con glaseado de queso crema, mini galleta Oreo y galleta triturada',
-        description: 'Glaseado blanco de queso crema coronado con mini galleta Oreo entera y galleta Oreo triturada.'
+        alt: 'Rol de canela Oreo con glaseado de queso crema, galleta Oreo entera y galleta triturada',
+        description: 'Glaseado blanco de queso crema coronado con galleta Oreo entera y galleta Oreo triturada.'
       },
       {
         id: 'rol-nutella',
@@ -657,6 +565,38 @@
     let lastGeneratedOrderText = '';
     let lastWhatsAppUrl = '';
 
+    function applyScheduleUI() {
+      const pill = document.getElementById('order-day-pill');
+      const pillText = document.getElementById('order-day-pill-text');
+      const closedBanner = document.getElementById('closed-day-banner');
+      const closedNext = document.getElementById('closed-day-next');
+      const drawerClosed = document.getElementById('drawer-closed-notice');
+      const drawerClosedNext = document.getElementById('drawer-closed-next');
+      const deliverySelect = document.getElementById('delivery-day');
+      const btnProceed = document.getElementById('btn-proceed-checkout');
+      const btnConfirm = document.getElementById('btn-confirm-order');
+
+      if (deliverySelect) {
+        deliverySelect.value = SCHEDULE.deliveryDay;
+      }
+
+      if (SCHEDULE.open) {
+        pillText.textContent = `Hoy ${SCHEDULE.todayLabel} recibimos pedidos · Entrega el ${SCHEDULE.deliveryDay}`;
+      } else {
+        pill.classList.remove('border-cobalt-100', 'text-cobalt');
+        pill.classList.add('border-amber-200', 'text-amber-800', 'bg-amber-50');
+        pillText.textContent = 'Pedidos solo Domingos, Martes y Jueves · Entregas Lunes, Miércoles y Viernes';
+        closedBanner.classList.remove('hidden');
+        closedNext.textContent = SCHEDULE.nextOrderLabel;
+        drawerClosed.classList.remove('hidden');
+        drawerClosedNext.textContent = SCHEDULE.nextOrderLabel;
+        btnProceed.disabled = true;
+        btnProceed.textContent = 'Pedidos solo Dom, Mar y Jue';
+        btnConfirm.disabled = true;
+        btnConfirm.textContent = 'Pedidos solo Dom, Mar y Jue';
+      }
+    }
+
     function renderProducts() {
       const grid = document.getElementById('products-grid');
       grid.innerHTML = PRODUCTS.map(product => {
@@ -664,15 +604,14 @@
         return `
           <article class="bg-white rounded-[28px] border border-slate-200/90 hover:border-cobalt/35 studio-card transition-all duration-300 flex flex-col justify-between overflow-hidden group">
             <div>
-              <!-- Fotografía de estudio clicable para zoom -->
-              <button type="button" onclick="openPhotoModal('${product.id}')" class="relative block w-full aspect-[4/3] bg-slate-100 overflow-hidden cursor-zoom-in text-left" aria-label="Ver foto ampliada de ${product.name}">
+              <button type="button" onclick="openPhotoModal('${product.id}')" class="relative block w-full aspect-[4/3] bg-white overflow-hidden cursor-zoom-in text-left" aria-label="Ver foto ampliada de ${product.name}">
                 <img
                   src="${product.image}"
                   alt="${product.alt}"
                   loading="lazy"
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                 >
-                <span class="absolute top-4 left-4 bg-white/92 backdrop-blur-md border border-white/80 text-cobalt text-[11px] font-bold px-3.5 py-1.5 rounded-full shadow-sm">
+                <span class="absolute top-4 left-4 bg-white/92 backdrop-blur-md border border-slate-200/70 text-cobalt text-[11px] font-bold px-3.5 py-1.5 rounded-full shadow-sm">
                   ${product.badge}
                 </span>
                 <span class="absolute bottom-3 right-3 w-8 h-8 rounded-full bg-white/85 backdrop-blur-md text-charcoal flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity shadow-sm" aria-hidden="true">
@@ -682,23 +621,15 @@
                 </span>
               </button>
 
-              <!-- Info del producto -->
               <div class="p-6 pb-3">
                 <div class="flex items-start justify-between gap-3">
-                  <h3 class="font-display font-bold text-xl text-charcoal leading-snug">
-                    ${product.name}
-                  </h3>
-                  <span class="font-display font-extrabold text-xl text-cobalt shrink-0 tabular-nums">
-                    $${product.price} <span class="text-xs font-semibold text-slate-400">MXN</span>
-                  </span>
+                  <h3 class="font-display font-bold text-xl text-charcoal leading-snug">${product.name}</h3>
+                  <span class="font-display font-extrabold text-xl text-cobalt shrink-0 tabular-nums">$${product.price} <span class="text-xs font-semibold text-slate-400">MXN</span></span>
                 </div>
-                <p class="text-sm text-slate-600 mt-2 leading-relaxed">
-                  ${product.description}
-                </p>
+                <p class="text-sm text-slate-600 mt-2 leading-relaxed">${product.description}</p>
               </div>
             </div>
 
-            <!-- Controles de cantidad y botón agregar -->
             <div class="p-6 pt-3 mt-1 flex items-center gap-3">
               <div class="inline-flex items-center bg-slate-100 rounded-full p-1 border border-slate-200/80">
                 <button type="button" onclick="changeCardQty('${product.id}', -1)" class="w-9 h-9 rounded-full bg-white text-charcoal hover:text-cobalt font-bold text-base flex items-center justify-center shadow-2xs transition-colors cursor-pointer" aria-label="Disminuir cantidad">−</button>
@@ -744,26 +675,21 @@
     }
 
     function addToCart(productId) {
+      if (!SCHEDULE.open) {
+        showToast('Solo recibimos pedidos Dom, Mar y Jue (entregas Lun, Mié y Vie)');
+        return;
+      }
       const product = PRODUCTS.find(p => p.id === productId);
       const { qty } = cardState[productId];
-
       const existingItem = cart.find(item => item.productId === product.id);
       if (existingItem) {
         existingItem.qty += qty;
       } else {
-        cart.push({
-          productId: product.id,
-          name: product.name,
-          price: product.price,
-          qty: qty,
-          image: product.image
-        });
+        cart.push({ productId: product.id, name: product.name, price: product.price, qty: qty, image: product.image });
       }
-
       cardState[productId].qty = 1;
       document.getElementById(`qty-display-${productId}`).textContent = 1;
       document.getElementById(`btn-price-${productId}`).textContent = `$${product.price}`;
-
       updateCartUI();
       const badge = document.getElementById('header-cart-count');
       badge.classList.remove('animate-cart-pop');
@@ -793,41 +719,27 @@
       const deliveryRadio = document.querySelector('input[name="deliveryType"]:checked');
       const value = deliveryRadio ? deliveryRadio.value : 'pickup_gdl';
       if (value === 'delivery_gdl_zpn') {
-        return {
-          value,
-          label: 'Envío a domicilio (Guadalajara / Zapopan)',
-          quoteText: 'Se cotiza al momento de mandar el WhatsApp',
-          isDelivery: true
-        };
+        return { value, label: 'Envío a domicilio (Guadalajara / Zapopan)', quoteText: 'Se cotiza al momento de mandar el WhatsApp', isDelivery: true };
       }
-      return {
-        value: 'pickup_gdl',
-        label: 'Recoger en punto de entrega (Guadalajara)',
-        quoteText: '$0 MXN (Gratis)',
-        isDelivery: false
-      };
+      return { value: 'pickup_gdl', label: 'Recoger en punto de entrega (Guadalajara)', quoteText: '$0 MXN (Gratis)', isDelivery: false };
     }
 
     function updateCartUI() {
       const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
       const subtotal = getSubtotal();
       const delivery = getDeliveryDetails();
-
       document.getElementById('header-cart-count').textContent = totalItems;
       document.getElementById('floating-cart-count').textContent = totalItems;
       document.getElementById('floating-cart-total').textContent = `$${subtotal} MXN`;
-
       const floatingBar = document.getElementById('floating-cart-bar');
       if (totalItems > 0) {
         floatingBar.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
       } else {
         floatingBar.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
       }
-
       const emptyState = document.getElementById('empty-cart-state');
       const itemsList = document.getElementById('cart-items-list');
       const footer = document.getElementById('drawer-footer');
-
       if (cart.length === 0) {
         emptyState.classList.remove('hidden');
         itemsList.innerHTML = '';
@@ -835,26 +747,21 @@
         switchDrawerStep('cart');
         return;
       }
-
       emptyState.classList.add('hidden');
       footer.classList.remove('hidden');
-
       itemsList.innerHTML = cart.map(item => `
         <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-slate-50 border border-slate-200/80">
-          <img src="${item.image}" alt="${item.name}" class="w-16 h-16 rounded-xl object-cover shrink-0 border border-slate-200/70">
-
+          <img src="${item.image}" alt="${item.name}" class="w-16 h-16 rounded-xl object-cover shrink-0 border border-slate-200/70 bg-white">
           <div class="flex-1 min-w-0">
             <h4 class="font-display font-bold text-sm text-charcoal leading-snug">${item.name}</h4>
             <p class="text-xs font-semibold text-slate-600 mt-1 tabular-nums">$${item.price * item.qty} MXN <span class="font-normal text-slate-400">($${item.price} c/u)</span></p>
           </div>
-
           <div class="flex flex-col items-end gap-2">
             <button type="button" onclick="removeCartItem('${item.productId}')" class="text-slate-400 hover:text-red-500 transition-colors cursor-pointer" aria-label="Eliminar producto">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
               </svg>
             </button>
-
             <div class="inline-flex items-center bg-white rounded-full border border-slate-200 px-1 py-0.5">
               <button type="button" onclick="updateCartItemQty('${item.productId}', -1)" class="w-6 h-6 text-xs font-bold text-charcoal hover:text-cobalt cursor-pointer">−</button>
               <span class="w-6 text-center text-xs font-bold text-charcoal tabular-nums">${item.qty}</span>
@@ -863,15 +770,10 @@
           </div>
         </div>
       `).join('');
-
       document.getElementById('summary-subtotal').textContent = `$${subtotal} MXN`;
       document.getElementById('summary-shipping-label').textContent = 'Envío';
-      document.getElementById('summary-shipping').textContent = delivery.isDelivery
-        ? 'Se cotiza al momento de mandar el WhatsApp'
-        : 'Recoger en GDL ($0 MXN)';
-      document.getElementById('summary-total').innerHTML = delivery.isDelivery
-        ? `$${subtotal} MXN <span class="block text-[11px] font-semibold text-slate-500">(+ envío por cotizar)</span>`
-        : `$${subtotal} MXN`;
+      document.getElementById('summary-shipping').textContent = delivery.isDelivery ? 'Se cotiza al momento de mandar el WhatsApp' : 'Recoger en GDL ($0 MXN)';
+      document.getElementById('summary-total').innerHTML = delivery.isDelivery ? `$${subtotal} MXN <span class="block text-[11px] font-semibold text-slate-500">(+ envío por cotizar)</span>` : `$${subtotal} MXN`;
     }
 
     function toggleCart(open) {
@@ -893,38 +795,38 @@
     }
 
     function switchDrawerStep(step) {
+      if (step === 'checkout' && !SCHEDULE.open) {
+        showToast('Solo recibimos pedidos los domingos, martes y jueves');
+        return;
+      }
       const cartView = document.getElementById('cart-items-view');
       const checkoutView = document.getElementById('checkout-form-view');
       const btnProceed = document.getElementById('btn-proceed-checkout');
       const btnConfirm = document.getElementById('btn-confirm-order');
       const title = document.getElementById('drawer-title');
       const subtitle = document.getElementById('drawer-subtitle');
-
       if (step === 'checkout') {
         cartView.classList.add('hidden');
         checkoutView.classList.remove('hidden');
         btnProceed.classList.add('hidden');
         btnConfirm.classList.remove('hidden');
         title.textContent = 'Datos de Entrega';
-        subtitle.textContent = 'Completa tu información para confirmar';
+        subtitle.textContent = 'Entregas únicamente Lunes, Miércoles y Viernes';
       } else {
         checkoutView.classList.add('hidden');
         cartView.classList.remove('hidden');
         btnConfirm.classList.add('hidden');
         btnProceed.classList.remove('hidden');
         title.textContent = 'Tu Pedido';
-        subtitle.textContent = 'Revisa tus roles antes de confirmar';
+        subtitle.textContent = 'Pedidos Dom, Mar y Jue · Entregas Lun, Mié y Vie';
       }
     }
 
     function handleDeliveryChange() {
       const delivery = getDeliveryDetails();
       const addressContainer = document.getElementById('address-field-container');
-      if (delivery.isDelivery) {
-        addressContainer.classList.remove('hidden');
-      } else {
-        addressContainer.classList.add('hidden');
-      }
+      if (delivery.isDelivery) addressContainer.classList.remove('hidden');
+      else addressContainer.classList.add('hidden');
       updateCartUI();
     }
 
@@ -932,46 +834,43 @@
       event.preventDefault();
       const errorBox = document.getElementById('checkout-error-box');
       errorBox.classList.add('hidden');
-
+      if (!SCHEDULE.open) {
+        errorBox.textContent = 'Solo recibimos pedidos los domingos, martes y jueves (entregas lunes, miércoles y viernes).';
+        errorBox.classList.remove('hidden');
+        return;
+      }
       if (cart.length === 0) {
         errorBox.textContent = 'Tu carrito está vacío. Agrega al menos un rol para continuar.';
         errorBox.classList.remove('hidden');
         return;
       }
-
+      const deliveryDay = document.getElementById('delivery-day').value;
       const name = document.getElementById('customer-name').value.trim();
       const phone = document.getElementById('customer-phone').value.trim();
       const delivery = getDeliveryDetails();
       const address = document.getElementById('customer-address').value.trim();
       const notes = document.getElementById('customer-notes').value.trim();
       const payment = document.getElementById('payment-method').value;
-
       if (!name) {
         errorBox.textContent = 'Por favor ingresa tu nombre completo.';
         errorBox.classList.remove('hidden');
         return;
       }
-
       const randomNum = Math.floor(1000 + Math.random() * 9000);
       const folio = `#ROL-${randomNum}`;
       const subtotal = getSubtotal();
-
       const itemsLines = cart.map(item => `• ${item.qty}x ${item.name} — $${item.price * item.qty} MXN`).join('\n');
-
       const deliveryText = delivery.isDelivery
         ? `Envío a domicilio — El envío se cotiza al momento de mandar el WhatsApp${address ? `\nColonia / Referencia: ${address}` : ''}`
         : `Recoger en punto de entrega (Guadalajara) — $0 MXN (Gratis)`;
-
       const phoneLine = phone ? `\nTeléfono: ${phone}` : '';
       const notesLine = notes ? `\nNotas: ${notes}` : '';
-      const totalLine = delivery.isDelivery
-        ? `Total productos: $${subtotal} MXN (+ envío por cotizar)`
-        : `Total: $${subtotal} MXN`;
-
+      const totalLine = delivery.isDelivery ? `Total productos: $${subtotal} MXN (+ envío por cotizar)` : `Total: $${subtotal} MXN`;
       const summaryText =
 `PEDIDO ROLETITO BAKERY — ${folio}
 ----------------------------------------
 Cliente: ${name}${phoneLine}
+Día de entrega: ${deliveryDay}
 Modalidad: ${deliveryText}
 Método de pago: ${payment}${notesLine}
 ----------------------------------------
@@ -981,15 +880,12 @@ ${itemsLines}
 Subtotal productos: $${subtotal} MXN
 Envío: ${delivery.quoteText}
 ${totalLine}`;
-
       lastGeneratedOrderText = summaryText;
       lastWhatsAppUrl = `https://wa.me/523318779897?text=${encodeURIComponent(summaryText)}`;
-
       document.getElementById('modal-folio-badge').textContent = folio;
       document.getElementById('modal-order-summary').textContent = summaryText;
       document.getElementById('btn-whatsapp-link').href = lastWhatsAppUrl;
       document.getElementById('copy-btn-text').textContent = 'Copiar resumen';
-
       toggleCart(false);
       const modal = document.getElementById('confirmation-modal');
       modal.classList.remove('hidden');
@@ -1023,6 +919,7 @@ ${totalLine}`;
       modal.classList.remove('flex');
       cart = [];
       document.getElementById('checkout-form-view').reset();
+      document.getElementById('delivery-day').value = SCHEDULE.deliveryDay;
       handleDeliveryChange();
       switchDrawerStep('cart');
       updateCartUI();
@@ -1034,9 +931,7 @@ ${totalLine}`;
       document.getElementById('toast-message').textContent = message;
       toast.classList.remove('translate-y-20', 'opacity-0');
       clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => {
-        toast.classList.add('translate-y-20', 'opacity-0');
-      }, 2600);
+      toastTimeout = setTimeout(() => { toast.classList.add('translate-y-20', 'opacity-0'); }, 2600);
     }
 
     window.addEventListener('keydown', (e) => {
@@ -1047,6 +942,7 @@ ${totalLine}`;
     });
 
     window.addEventListener('DOMContentLoaded', () => {
+      applyScheduleUI();
       renderProducts();
       updateCartUI();
     });
